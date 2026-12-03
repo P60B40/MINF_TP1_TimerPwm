@@ -58,6 +58,7 @@ SUBSTITUTE GOODS, TECHNOLOGY, SERVICES, OR ANY CLAIMS BY THIRD PARTIES
 #include <stdlib.h>
 #include "system_config.h"
 #include "system_definitions.h"
+#include "Mc32DriverAdc.h"
 
 // DOM-IGNORE-BEGIN
 #ifdef __cplusplus  // Provide C++ Compatibility
@@ -114,6 +115,8 @@ typedef struct
     APP_STATES state;
 
     /* TODO: Define any additional data used by the application. */
+    
+    S_ADCResults adcRes;
 
 } APP_DATA;
 
@@ -197,6 +200,7 @@ void APP_Initialize ( void );
  */
 
 void APP_Tasks( void );
+
 
 
 #endif /* _APP_H */

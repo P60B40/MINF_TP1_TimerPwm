@@ -146,7 +146,8 @@ build/default/debug/_ext/1688732426/system_init.o: \
  ../../../../../../../framework/driver/tmr/drv_tmr_compatibility.h \
  ../../../../../../../framework/system/ports/sys_ports.h \
  ../../../../../../../framework/system/ports/sys_ports_definitions.h \
- ../src/app.h ../src/system_config/default/system_definitions.h
+ ../src/app.h ../src/system_config/default/system_definitions.h \
+ ../../../../../../../bsp/pic32mx_skes/Mc32DriverAdc.h
 
 ../src/system_config/default/system_config.h:
 
@@ -443,3 +444,5 @@ build/default/debug/_ext/1688732426/system_init.o: \
 ../src/app.h:
 
 ../src/system_config/default/system_definitions.h:
+
+../../../../../../../bsp/pic32mx_skes/Mc32DriverAdc.h:

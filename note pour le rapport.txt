@@ -1,0 +1,12 @@
+calcule pour OC2 et 3 fct GPWM_ExecPWM  :
+
+pulseOC2 = (absSpeed * 1999) / 99;
+
+car vitesse va de 0 à 99
+et que la valeur du timer est 0 à 1999  (règle de trois)
+
+pulseOC3 = 3000 + ((absAngle * 9000) / 180);
+
+décalage de 3000 ticks pour commencé à 0.6ms
+valeur du timer pour 2.4ms 12000 (règle de trois)
+*9000 car (12000-3000=9000) pour la plage disponible

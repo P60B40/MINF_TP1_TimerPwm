@@ -10,8 +10,8 @@
     <memory name="data">              
       <units>bytes</units>                 
       <length>131072</length>                 
-      <used>108</used>                     
-      <free>130964</free>                     
+      <used>112</used>                     
+      <free>130960</free>                     
     </memory>                              
   </executable>                            
 </project>                                 

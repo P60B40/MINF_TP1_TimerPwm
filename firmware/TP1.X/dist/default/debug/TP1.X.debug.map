@@ -7,113 +7,113 @@ Optional file libmchp_peripheral.a not found
 
 Optional file libmchp_peripheral_32MX795F512L.a not found
 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libpic32.a(default-bootstrap-exception-handler.o)
-                              C:\Users\MOHZIT~1\AppData\Local\Temp\ccCsrWWk.o (_bootstrap_exception_handler)
+                              C:\Users\MOHZIT~1\AppData\Local\Temp\ccQJStjk.o (_bootstrap_exception_handler)
 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libpic32.a(default-on-reset.o)
-                              C:\Users\MOHZIT~1\AppData\Local\Temp\ccCsrWWk.o (_on_reset)
+                              C:\Users\MOHZIT~1\AppData\Local\Temp\ccQJStjk.o (_on_reset)
 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libpic32.a(default-on-bootstrap.o)
-                              C:\Users\MOHZIT~1\AppData\Local\Temp\ccCsrWWk.o (_on_bootstrap)
+                              C:\Users\MOHZIT~1\AppData\Local\Temp\ccQJStjk.o (_on_bootstrap)
 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libpic32.a(default-nmi-handler.o)
-                              C:\Users\MOHZIT~1\AppData\Local\Temp\ccCsrWWk.o (_nmi_handler)
+                              C:\Users\MOHZIT~1\AppData\Local\Temp\ccQJStjk.o (_nmi_handler)
 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libpic32.a(pic32_data_init.o)
-                              C:\Users\MOHZIT~1\AppData\Local\Temp\ccCsrWWk.o (__pic32_data_init)
+                              C:\Users\MOHZIT~1\AppData\Local\Temp\ccQJStjk.o (__pic32_data_init)
 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libpic32.a(general-exception.o)
-                              C:\Users\MOHZIT~1\AppData\Local\Temp\ccCsrWWk.o (_general_exception_context)
+                              C:\Users\MOHZIT~1\AppData\Local\Temp\ccQJStjk.o (_general_exception_context)
 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libpic32.a(vector0.o)
-                              C:\Users\MOHZIT~1\AppData\Local\Temp\ccuUEZI6.o (__vector_dispatch_0)
+                              C:\Users\MOHZIT~1\AppData\Local\Temp\ccEefaJE.o (__vector_dispatch_0)
 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libpic32.a(vector1.o)
-                              C:\Users\MOHZIT~1\AppData\Local\Temp\ccuUEZI6.o (__vector_dispatch_1)
+                              C:\Users\MOHZIT~1\AppData\Local\Temp\ccEefaJE.o (__vector_dispatch_1)
 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libpic32.a(vector2.o)
-                              C:\Users\MOHZIT~1\AppData\Local\Temp\ccuUEZI6.o (__vector_dispatch_2)
+                              C:\Users\MOHZIT~1\AppData\Local\Temp\ccEefaJE.o (__vector_dispatch_2)
 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libpic32.a(vector3.o)
-                              C:\Users\MOHZIT~1\AppData\Local\Temp\ccuUEZI6.o (__vector_dispatch_3)
+                              C:\Users\MOHZIT~1\AppData\Local\Temp\ccEefaJE.o (__vector_dispatch_3)
 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libpic32.a(vector5.o)
-                              C:\Users\MOHZIT~1\AppData\Local\Temp\ccuUEZI6.o (__vector_dispatch_5)
+                              C:\Users\MOHZIT~1\AppData\Local\Temp\ccEefaJE.o (__vector_dispatch_5)
 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libpic32.a(vector6.o)
-                              C:\Users\MOHZIT~1\AppData\Local\Temp\ccuUEZI6.o (__vector_dispatch_6)
+                              C:\Users\MOHZIT~1\AppData\Local\Temp\ccEefaJE.o (__vector_dispatch_6)
 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libpic32.a(vector7.o)
-                              C:\Users\MOHZIT~1\AppData\Local\Temp\ccuUEZI6.o (__vector_dispatch_7)
+                              C:\Users\MOHZIT~1\AppData\Local\Temp\ccEefaJE.o (__vector_dispatch_7)
 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libpic32.a(vector9.o)
-                              C:\Users\MOHZIT~1\AppData\Local\Temp\ccuUEZI6.o (__vector_dispatch_9)
+                              C:\Users\MOHZIT~1\AppData\Local\Temp\ccEefaJE.o (__vector_dispatch_9)
 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libpic32.a(vector10.o)
-                              C:\Users\MOHZIT~1\AppData\Local\Temp\ccuUEZI6.o (__vector_dispatch_10)
+                              C:\Users\MOHZIT~1\AppData\Local\Temp\ccEefaJE.o (__vector_dispatch_10)
 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libpic32.a(vector11.o)
-                              C:\Users\MOHZIT~1\AppData\Local\Temp\ccuUEZI6.o (__vector_dispatch_11)
+                              C:\Users\MOHZIT~1\AppData\Local\Temp\ccEefaJE.o (__vector_dispatch_11)
 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libpic32.a(vector13.o)
-                              C:\Users\MOHZIT~1\AppData\Local\Temp\ccuUEZI6.o (__vector_dispatch_13)
+                              C:\Users\MOHZIT~1\AppData\Local\Temp\ccEefaJE.o (__vector_dispatch_13)
 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libpic32.a(vector14.o)
-                              C:\Users\MOHZIT~1\AppData\Local\Temp\ccuUEZI6.o (__vector_dispatch_14)
+                              C:\Users\MOHZIT~1\AppData\Local\Temp\ccEefaJE.o (__vector_dispatch_14)
 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libpic32.a(vector15.o)
-                              C:\Users\MOHZIT~1\AppData\Local\Temp\ccuUEZI6.o (__vector_dispatch_15)
+                              C:\Users\MOHZIT~1\AppData\Local\Temp\ccEefaJE.o (__vector_dispatch_15)
 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libpic32.a(vector17.o)
-                              C:\Users\MOHZIT~1\AppData\Local\Temp\ccuUEZI6.o (__vector_dispatch_17)
+                              C:\Users\MOHZIT~1\AppData\Local\Temp\ccEefaJE.o (__vector_dispatch_17)
 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libpic32.a(vector18.o)
-                              C:\Users\MOHZIT~1\AppData\Local\Temp\ccuUEZI6.o (__vector_dispatch_18)
+                              C:\Users\MOHZIT~1\AppData\Local\Temp\ccEefaJE.o (__vector_dispatch_18)
 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libpic32.a(vector19.o)
-                              C:\Users\MOHZIT~1\AppData\Local\Temp\ccuUEZI6.o (__vector_dispatch_19)
+                              C:\Users\MOHZIT~1\AppData\Local\Temp\ccEefaJE.o (__vector_dispatch_19)
 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libpic32.a(vector20.o)
-                              C:\Users\MOHZIT~1\AppData\Local\Temp\ccuUEZI6.o (__vector_dispatch_20)
+                              C:\Users\MOHZIT~1\AppData\Local\Temp\ccEefaJE.o (__vector_dispatch_20)
 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libpic32.a(vector21.o)
-                              C:\Users\MOHZIT~1\AppData\Local\Temp\ccuUEZI6.o (__vector_dispatch_21)
+                              C:\Users\MOHZIT~1\AppData\Local\Temp\ccEefaJE.o (__vector_dispatch_21)
 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libpic32.a(vector22.o)
-                              C:\Users\MOHZIT~1\AppData\Local\Temp\ccuUEZI6.o (__vector_dispatch_22)
+                              C:\Users\MOHZIT~1\AppData\Local\Temp\ccEefaJE.o (__vector_dispatch_22)
 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libpic32.a(vector23.o)
-                              C:\Users\MOHZIT~1\AppData\Local\Temp\ccuUEZI6.o (__vector_dispatch_23)
+                              C:\Users\MOHZIT~1\AppData\Local\Temp\ccEefaJE.o (__vector_dispatch_23)
 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libpic32.a(vector24.o)
-                              C:\Users\MOHZIT~1\AppData\Local\Temp\ccuUEZI6.o (__vector_dispatch_24)
+                              C:\Users\MOHZIT~1\AppData\Local\Temp\ccEefaJE.o (__vector_dispatch_24)
 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libpic32.a(vector25.o)
-                              C:\Users\MOHZIT~1\AppData\Local\Temp\ccuUEZI6.o (__vector_dispatch_25)
+                              C:\Users\MOHZIT~1\AppData\Local\Temp\ccEefaJE.o (__vector_dispatch_25)
 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libpic32.a(vector26.o)
-                              C:\Users\MOHZIT~1\AppData\Local\Temp\ccuUEZI6.o (__vector_dispatch_26)
+                              C:\Users\MOHZIT~1\AppData\Local\Temp\ccEefaJE.o (__vector_dispatch_26)
 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libpic32.a(vector27.o)
-                              C:\Users\MOHZIT~1\AppData\Local\Temp\ccuUEZI6.o (__vector_dispatch_27)
+                              C:\Users\MOHZIT~1\AppData\Local\Temp\ccEefaJE.o (__vector_dispatch_27)
 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libpic32.a(vector28.o)
-                              C:\Users\MOHZIT~1\AppData\Local\Temp\ccuUEZI6.o (__vector_dispatch_28)
+                              C:\Users\MOHZIT~1\AppData\Local\Temp\ccEefaJE.o (__vector_dispatch_28)
 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libpic32.a(vector29.o)
-                              C:\Users\MOHZIT~1\AppData\Local\Temp\ccuUEZI6.o (__vector_dispatch_29)
+                              C:\Users\MOHZIT~1\AppData\Local\Temp\ccEefaJE.o (__vector_dispatch_29)
 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libpic32.a(vector30.o)
-                              C:\Users\MOHZIT~1\AppData\Local\Temp\ccuUEZI6.o (__vector_dispatch_30)
+                              C:\Users\MOHZIT~1\AppData\Local\Temp\ccEefaJE.o (__vector_dispatch_30)
 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libpic32.a(vector31.o)
-                              C:\Users\MOHZIT~1\AppData\Local\Temp\ccuUEZI6.o (__vector_dispatch_31)
+                              C:\Users\MOHZIT~1\AppData\Local\Temp\ccEefaJE.o (__vector_dispatch_31)
 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libpic32.a(vector32.o)
-                              C:\Users\MOHZIT~1\AppData\Local\Temp\ccuUEZI6.o (__vector_dispatch_32)
+                              C:\Users\MOHZIT~1\AppData\Local\Temp\ccEefaJE.o (__vector_dispatch_32)
 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libpic32.a(vector33.o)
-                              C:\Users\MOHZIT~1\AppData\Local\Temp\ccuUEZI6.o (__vector_dispatch_33)
+                              C:\Users\MOHZIT~1\AppData\Local\Temp\ccEefaJE.o (__vector_dispatch_33)
 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libpic32.a(vector34.o)
-                              C:\Users\MOHZIT~1\AppData\Local\Temp\ccuUEZI6.o (__vector_dispatch_34)
+                              C:\Users\MOHZIT~1\AppData\Local\Temp\ccEefaJE.o (__vector_dispatch_34)
 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libpic32.a(vector35.o)
-                              C:\Users\MOHZIT~1\AppData\Local\Temp\ccuUEZI6.o (__vector_dispatch_35)
+                              C:\Users\MOHZIT~1\AppData\Local\Temp\ccEefaJE.o (__vector_dispatch_35)
 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libpic32.a(vector36.o)
-                              C:\Users\MOHZIT~1\AppData\Local\Temp\ccuUEZI6.o (__vector_dispatch_36)
+                              C:\Users\MOHZIT~1\AppData\Local\Temp\ccEefaJE.o (__vector_dispatch_36)
 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libpic32.a(vector37.o)
-                              C:\Users\MOHZIT~1\AppData\Local\Temp\ccuUEZI6.o (__vector_dispatch_37)
+                              C:\Users\MOHZIT~1\AppData\Local\Temp\ccEefaJE.o (__vector_dispatch_37)
 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libpic32.a(vector38.o)
-                              C:\Users\MOHZIT~1\AppData\Local\Temp\ccuUEZI6.o (__vector_dispatch_38)
+                              C:\Users\MOHZIT~1\AppData\Local\Temp\ccEefaJE.o (__vector_dispatch_38)
 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libpic32.a(vector39.o)
-                              C:\Users\MOHZIT~1\AppData\Local\Temp\ccuUEZI6.o (__vector_dispatch_39)
+                              C:\Users\MOHZIT~1\AppData\Local\Temp\ccEefaJE.o (__vector_dispatch_39)
 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libpic32.a(vector40.o)
-                              C:\Users\MOHZIT~1\AppData\Local\Temp\ccuUEZI6.o (__vector_dispatch_40)
+                              C:\Users\MOHZIT~1\AppData\Local\Temp\ccEefaJE.o (__vector_dispatch_40)
 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libpic32.a(vector41.o)
-                              C:\Users\MOHZIT~1\AppData\Local\Temp\ccuUEZI6.o (__vector_dispatch_41)
+                              C:\Users\MOHZIT~1\AppData\Local\Temp\ccEefaJE.o (__vector_dispatch_41)
 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libpic32.a(vector42.o)
-                              C:\Users\MOHZIT~1\AppData\Local\Temp\ccuUEZI6.o (__vector_dispatch_42)
+                              C:\Users\MOHZIT~1\AppData\Local\Temp\ccEefaJE.o (__vector_dispatch_42)
 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libpic32.a(vector43.o)
-                              C:\Users\MOHZIT~1\AppData\Local\Temp\ccuUEZI6.o (__vector_dispatch_43)
+                              C:\Users\MOHZIT~1\AppData\Local\Temp\ccEefaJE.o (__vector_dispatch_43)
 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libpic32.a(vector44.o)
-                              C:\Users\MOHZIT~1\AppData\Local\Temp\ccuUEZI6.o (__vector_dispatch_44)
+                              C:\Users\MOHZIT~1\AppData\Local\Temp\ccEefaJE.o (__vector_dispatch_44)
 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libpic32.a(vector45.o)
-                              C:\Users\MOHZIT~1\AppData\Local\Temp\ccuUEZI6.o (__vector_dispatch_45)
+                              C:\Users\MOHZIT~1\AppData\Local\Temp\ccEefaJE.o (__vector_dispatch_45)
 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libpic32.a(vector46.o)
-                              C:\Users\MOHZIT~1\AppData\Local\Temp\ccuUEZI6.o (__vector_dispatch_46)
+                              C:\Users\MOHZIT~1\AppData\Local\Temp\ccEefaJE.o (__vector_dispatch_46)
 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libpic32.a(vector47.o)
-                              C:\Users\MOHZIT~1\AppData\Local\Temp\ccuUEZI6.o (__vector_dispatch_47)
+                              C:\Users\MOHZIT~1\AppData\Local\Temp\ccEefaJE.o (__vector_dispatch_47)
 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libpic32.a(vector48.o)
-                              C:\Users\MOHZIT~1\AppData\Local\Temp\ccuUEZI6.o (__vector_dispatch_48)
+                              C:\Users\MOHZIT~1\AppData\Local\Temp\ccEefaJE.o (__vector_dispatch_48)
 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libpic32.a(vector49.o)
-                              C:\Users\MOHZIT~1\AppData\Local\Temp\ccuUEZI6.o (__vector_dispatch_49)
+                              C:\Users\MOHZIT~1\AppData\Local\Temp\ccEefaJE.o (__vector_dispatch_49)
 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libpic32.a(vector50.o)
-                              C:\Users\MOHZIT~1\AppData\Local\Temp\ccuUEZI6.o (__vector_dispatch_50)
+                              C:\Users\MOHZIT~1\AppData\Local\Temp\ccEefaJE.o (__vector_dispatch_50)
 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libpic32.a(vector51.o)
-                              C:\Users\MOHZIT~1\AppData\Local\Temp\ccuUEZI6.o (__vector_dispatch_51)
+                              C:\Users\MOHZIT~1\AppData\Local\Temp\ccEefaJE.o (__vector_dispatch_51)
 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libpic32.a(defaultinterrupt.o)
                               c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libpic32.a(vector0.o) (_DefaultInterrupt)
 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libc.a(vsprintf.o)
@@ -170,6 +170,7 @@ Common symbol       size              file
 
 sysObj              0x10              build/default/debug/_ext/1688732426/system_init.o
 sysDevconObj        0x8               build/default/debug/_ext/340578644/sys_devcon.o
+PWMData             0x4               build/default/debug/_ext/1360937237/gestPWM.o
 appData             0x4               build/default/debug/_ext/1360937237/app.o
 
 Microchip PIC32 Memory-Usage Report
@@ -209,8 +210,8 @@ section                    address  length [bytes]      (dec)  Description
 .vector_default         0x9d001510           0x48          72   
 .text                   0x9d001558           0x44          68  App's exec code 
 .text.SYS_DEVCON_Initia 0x9d00159c           0x3c          60   
-.text.SYS_INT_Initializ 0x9d0015d8           0x34          52   
-.text.SYS_DEVCON_JTAGDi 0x9d00160c           0x34          52   
+.text.SYS_DEVCON_JTAGDi 0x9d0015d8           0x34          52   
+.text.SYS_INT_Initializ 0x9d00160c           0x34          52   
 .text.SYS_Tasks         0x9d001640           0x30          48   
 .text.main              0x9d001670           0x2c          44   
 .text.SYS_CLK_SystemFre 0x9d00169c           0x28          40   
@@ -329,19 +330,19 @@ kseg1 Data-Memory Usage
 section                    address  length [bytes]      (dec)  Description
 -------                 ----------  -------------------------  -----------
 .sdata                  0xa0000000            0x4           4  Small init data 
-.sbss                   0xa0000004           0x1c          28  Small uninit data 
-.data                   0xa0000020           0x4c          76  Initialized data 
-         Total kseg1_data_mem used  :        0x6c         108  0.1% of 0x20000
+.sbss                   0xa0000004           0x20          32  Small uninit data 
+.data                   0xa0000024           0x4c          76  Initialized data 
+         Total kseg1_data_mem used  :        0x70         112  0.1% of 0x20000
         --------------------------------------------------------------------------
-            Total Data Memory used  :        0x6c         108  0.1% of 0x20000
+            Total Data Memory used  :        0x70         112  0.1% of 0x20000
         --------------------------------------------------------------------------
 
 
 Dynamic Data-Memory Reservation
 section                    address  length [bytes]      (dec)  Description
 -------                 ----------  -------------------------  -----------
-heap                    0xa0000070              0           0  Reserved for heap 
-stack                   0xa0000088        0x1ff68      130920  Reserved for stack 
+heap                    0xa0000078              0           0  Reserved for heap 
+stack                   0xa0000090        0x1ff68      130920  Reserved for stack 
 
         --------------------------------------------------------------------------
 
@@ -350,121 +351,6 @@ Discarded input sections
  .text          0x00000000        0x0 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\debug-exception-return.o
  .data          0x00000000        0x0 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\debug-exception-return.o
  .bss           0x00000000        0x0 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\debug-exception-return.o
- .text          0x00000000        0x0 build/default/debug/_ext/1360937237/app.o
- .data          0x00000000        0x0 build/default/debug/_ext/1360937237/app.o
- .bss           0x00000000        0x0 build/default/debug/_ext/1360937237/app.o
- .reginfo       0x00000000       0x18 build/default/debug/_ext/1360937237/app.o
- .text          0x00000000        0x0 build/default/debug/_ext/1360937237/main.o
- .data          0x00000000        0x0 build/default/debug/_ext/1360937237/main.o
- .bss           0x00000000        0x0 build/default/debug/_ext/1360937237/main.o
- .reginfo       0x00000000       0x18 build/default/debug/_ext/1360937237/main.o
- .text          0x00000000        0x0 build/default/debug/_ext/1140991836/sys_int_pic32.o
- .data          0x00000000        0x0 build/default/debug/_ext/1140991836/sys_int_pic32.o
- .bss           0x00000000        0x0 build/default/debug/_ext/1140991836/sys_int_pic32.o
- .reginfo       0x00000000       0x18 build/default/debug/_ext/1140991836/sys_int_pic32.o
- .text.SYS_INT_StatusGetAndDisable
-                0x00000000       0x3c build/default/debug/_ext/1140991836/sys_int_pic32.o
- .text.SYS_INT_StatusRestore
-                0x00000000       0x38 build/default/debug/_ext/1140991836/sys_int_pic32.o
- .text.SYS_INT_Disable
-                0x00000000       0x48 build/default/debug/_ext/1140991836/sys_int_pic32.o
- .text.SYS_INT_SourceDisable
-                0x00000000       0x70 build/default/debug/_ext/1140991836/sys_int_pic32.o
- .text.SYS_INT_ExternalInterruptTriggerSet
-                0x00000000       0x68 build/default/debug/_ext/1140991836/sys_int_pic32.o
- .text          0x00000000        0x0 build/default/debug/_ext/1623445232/bsp.o
- .data          0x00000000        0x0 build/default/debug/_ext/1623445232/bsp.o
- .bss           0x00000000        0x0 build/default/debug/_ext/1623445232/bsp.o
- .reginfo       0x00000000       0x18 build/default/debug/_ext/1623445232/bsp.o
- .text.BSP_LEDInit
-                0x00000000      0x130 build/default/debug/_ext/1623445232/bsp.o
- .text.BSP_LEDStateSet
-                0x00000000       0x90 build/default/debug/_ext/1623445232/bsp.o
- .text.BSP_LEDOn
-                0x00000000       0x6c build/default/debug/_ext/1623445232/bsp.o
- .text.BSP_LEDOff
-                0x00000000       0x6c build/default/debug/_ext/1623445232/bsp.o
- .text.BSP_LEDStateGet
-                0x00000000       0x88 build/default/debug/_ext/1623445232/bsp.o
- .text.BSP_LEDToggle
-                0x00000000       0x6c build/default/debug/_ext/1623445232/bsp.o
- .text.BSP_SwitchStateGet
-                0x00000000       0x40 build/default/debug/_ext/1623445232/bsp.o
- .text.BSP_EnableHbrige
-                0x00000000       0xe4 build/default/debug/_ext/1623445232/bsp.o
- .text          0x00000000        0x0 build/default/debug/_ext/1623445232/Mc32Delays.o
- .data          0x00000000        0x0 build/default/debug/_ext/1623445232/Mc32Delays.o
- .bss           0x00000000        0x0 build/default/debug/_ext/1623445232/Mc32Delays.o
- .reginfo       0x00000000       0x18 build/default/debug/_ext/1623445232/Mc32Delays.o
- .text.delay500ns
-                0x00000000       0x4c build/default/debug/_ext/1623445232/Mc32Delays.o
- .text.delay_us
-                0x00000000       0xfc build/default/debug/_ext/1623445232/Mc32Delays.o
- .text.delay_ms
-                0x00000000       0x68 build/default/debug/_ext/1623445232/Mc32Delays.o
- .text.delay_msCt
-                0x00000000       0x80 build/default/debug/_ext/1623445232/Mc32Delays.o
- .text.delay_usCt
-                0x00000000       0x68 build/default/debug/_ext/1623445232/Mc32Delays.o
- .text.delay500nsCt
-                0x00000000       0x48 build/default/debug/_ext/1623445232/Mc32Delays.o
- .text          0x00000000        0x0 build/default/debug/_ext/1623445232/Mc32DriverAdc.o
- .data          0x00000000        0x0 build/default/debug/_ext/1623445232/Mc32DriverAdc.o
- .bss           0x00000000        0x0 build/default/debug/_ext/1623445232/Mc32DriverAdc.o
- .reginfo       0x00000000       0x18 build/default/debug/_ext/1623445232/Mc32DriverAdc.o
- .text.BSP_InitADC10
-                0x00000000      0x104 build/default/debug/_ext/1623445232/Mc32DriverAdc.o
- .text.BSP_ReadAllADC
-                0x00000000       0xf8 build/default/debug/_ext/1623445232/Mc32DriverAdc.o
- .text          0x00000000        0x0 build/default/debug/_ext/1623445232/Mc32DriverAdcAlt.o
- .data          0x00000000        0x0 build/default/debug/_ext/1623445232/Mc32DriverAdcAlt.o
- .bss           0x00000000        0x0 build/default/debug/_ext/1623445232/Mc32DriverAdcAlt.o
- .reginfo       0x00000000       0x18 build/default/debug/_ext/1623445232/Mc32DriverAdcAlt.o
- .text.BSP_InitADC10Alt
-                0x00000000      0x164 build/default/debug/_ext/1623445232/Mc32DriverAdcAlt.o
- .text.BSP_ReadADCAlt
-                0x00000000       0xf8 build/default/debug/_ext/1623445232/Mc32DriverAdcAlt.o
- .text          0x00000000        0x0 build/default/debug/_ext/1623445232/Mc32DriverLcd.o
- .data          0x00000000        0x0 build/default/debug/_ext/1623445232/Mc32DriverLcd.o
- .bss           0x00000000        0x0 build/default/debug/_ext/1623445232/Mc32DriverLcd.o
- .reginfo       0x00000000       0x18 build/default/debug/_ext/1623445232/Mc32DriverLcd.o
- .rodata        0x00000000        0x8 build/default/debug/_ext/1623445232/Mc32DriverLcd.o
- .text.lcd_init
-                0x00000000      0x174 build/default/debug/_ext/1623445232/Mc32DriverLcd.o
- .text.lcd_read_byte
-                0x00000000      0x230 build/default/debug/_ext/1623445232/Mc32DriverLcd.o
- .text.lcd_send_nibble
-                0x00000000       0xec build/default/debug/_ext/1623445232/Mc32DriverLcd.o
- .text.lcd_send_byte
-                0x00000000       0xbc build/default/debug/_ext/1623445232/Mc32DriverLcd.o
- .text.lcd_gotoxy
-                0x00000000       0x88 build/default/debug/_ext/1623445232/Mc32DriverLcd.o
- .text.lcd_putc
-                0x00000000       0xc0 build/default/debug/_ext/1623445232/Mc32DriverLcd.o
- .text.lcd_put_string_ram
-                0x00000000       0x68 build/default/debug/_ext/1623445232/Mc32DriverLcd.o
- .text.lcd_getc
-                0x00000000       0x9c build/default/debug/_ext/1623445232/Mc32DriverLcd.o
- .text.printf_lcd
-                0x00000000       0x6c build/default/debug/_ext/1623445232/Mc32DriverLcd.o
- .text.lcd_ClearLine
-                0x00000000       0x98 build/default/debug/_ext/1623445232/Mc32DriverLcd.o
- .text.lcd_bl_on
-                0x00000000       0x34 build/default/debug/_ext/1623445232/Mc32DriverLcd.o
- .text.lcd_bl_off
-                0x00000000       0x30 build/default/debug/_ext/1623445232/Mc32DriverLcd.o
- .text          0x00000000        0x0 build/default/debug/_ext/1623445232/Mc32CoreTimer.o
- .data          0x00000000        0x0 build/default/debug/_ext/1623445232/Mc32CoreTimer.o
- .bss           0x00000000        0x0 build/default/debug/_ext/1623445232/Mc32CoreTimer.o
- .reginfo       0x00000000       0x18 build/default/debug/_ext/1623445232/Mc32CoreTimer.o
- .text.OpenCoreTimer
-                0x00000000       0x44 build/default/debug/_ext/1623445232/Mc32CoreTimer.o
- .text.ReadCoreTimer
-                0x00000000       0x2c build/default/debug/_ext/1623445232/Mc32CoreTimer.o
- .text.UpdateCoreTimer
-                0x00000000       0x48 build/default/debug/_ext/1623445232/Mc32CoreTimer.o
- .text.WriteCoreTimer
-                0x00000000       0x38 build/default/debug/_ext/1623445232/Mc32CoreTimer.o
  .text          0x00000000        0x0 build/default/debug/_ext/1047219354/drv_oc_mapping.o
  .data          0x00000000        0x0 build/default/debug/_ext/1047219354/drv_oc_mapping.o
  .bss           0x00000000        0x0 build/default/debug/_ext/1047219354/drv_oc_mapping.o
@@ -875,6 +761,135 @@ Discarded input sections
  .data          0x00000000        0x0 build/default/debug/_ext/1688732426/system_tasks.o
  .bss           0x00000000        0x0 build/default/debug/_ext/1688732426/system_tasks.o
  .reginfo       0x00000000       0x18 build/default/debug/_ext/1688732426/system_tasks.o
+ .text          0x00000000        0x0 build/default/debug/_ext/1360937237/app.o
+ .data          0x00000000        0x0 build/default/debug/_ext/1360937237/app.o
+ .bss           0x00000000        0x0 build/default/debug/_ext/1360937237/app.o
+ .reginfo       0x00000000       0x18 build/default/debug/_ext/1360937237/app.o
+ .text          0x00000000        0x0 build/default/debug/_ext/1360937237/main.o
+ .data          0x00000000        0x0 build/default/debug/_ext/1360937237/main.o
+ .bss           0x00000000        0x0 build/default/debug/_ext/1360937237/main.o
+ .reginfo       0x00000000       0x18 build/default/debug/_ext/1360937237/main.o
+ .text          0x00000000        0x0 build/default/debug/_ext/1623445232/bsp.o
+ .data          0x00000000        0x0 build/default/debug/_ext/1623445232/bsp.o
+ .bss           0x00000000        0x0 build/default/debug/_ext/1623445232/bsp.o
+ .reginfo       0x00000000       0x18 build/default/debug/_ext/1623445232/bsp.o
+ .text.BSP_LEDInit
+                0x00000000      0x130 build/default/debug/_ext/1623445232/bsp.o
+ .text.BSP_LEDStateSet
+                0x00000000       0x90 build/default/debug/_ext/1623445232/bsp.o
+ .text.BSP_LEDOn
+                0x00000000       0x6c build/default/debug/_ext/1623445232/bsp.o
+ .text.BSP_LEDOff
+                0x00000000       0x6c build/default/debug/_ext/1623445232/bsp.o
+ .text.BSP_LEDStateGet
+                0x00000000       0x88 build/default/debug/_ext/1623445232/bsp.o
+ .text.BSP_LEDToggle
+                0x00000000       0x6c build/default/debug/_ext/1623445232/bsp.o
+ .text.BSP_SwitchStateGet
+                0x00000000       0x40 build/default/debug/_ext/1623445232/bsp.o
+ .text.BSP_EnableHbrige
+                0x00000000       0xe4 build/default/debug/_ext/1623445232/bsp.o
+ .text          0x00000000        0x0 build/default/debug/_ext/1623445232/Mc32Delays.o
+ .data          0x00000000        0x0 build/default/debug/_ext/1623445232/Mc32Delays.o
+ .bss           0x00000000        0x0 build/default/debug/_ext/1623445232/Mc32Delays.o
+ .reginfo       0x00000000       0x18 build/default/debug/_ext/1623445232/Mc32Delays.o
+ .text.delay500ns
+                0x00000000       0x4c build/default/debug/_ext/1623445232/Mc32Delays.o
+ .text.delay_us
+                0x00000000       0xfc build/default/debug/_ext/1623445232/Mc32Delays.o
+ .text.delay_ms
+                0x00000000       0x68 build/default/debug/_ext/1623445232/Mc32Delays.o
+ .text.delay_msCt
+                0x00000000       0x80 build/default/debug/_ext/1623445232/Mc32Delays.o
+ .text.delay_usCt
+                0x00000000       0x68 build/default/debug/_ext/1623445232/Mc32Delays.o
+ .text.delay500nsCt
+                0x00000000       0x48 build/default/debug/_ext/1623445232/Mc32Delays.o
+ .text          0x00000000        0x0 build/default/debug/_ext/1623445232/Mc32DriverAdc.o
+ .data          0x00000000        0x0 build/default/debug/_ext/1623445232/Mc32DriverAdc.o
+ .bss           0x00000000        0x0 build/default/debug/_ext/1623445232/Mc32DriverAdc.o
+ .reginfo       0x00000000       0x18 build/default/debug/_ext/1623445232/Mc32DriverAdc.o
+ .text.BSP_InitADC10
+                0x00000000      0x104 build/default/debug/_ext/1623445232/Mc32DriverAdc.o
+ .text.BSP_ReadAllADC
+                0x00000000       0xf8 build/default/debug/_ext/1623445232/Mc32DriverAdc.o
+ .text          0x00000000        0x0 build/default/debug/_ext/1623445232/Mc32DriverAdcAlt.o
+ .data          0x00000000        0x0 build/default/debug/_ext/1623445232/Mc32DriverAdcAlt.o
+ .bss           0x00000000        0x0 build/default/debug/_ext/1623445232/Mc32DriverAdcAlt.o
+ .reginfo       0x00000000       0x18 build/default/debug/_ext/1623445232/Mc32DriverAdcAlt.o
+ .text.BSP_InitADC10Alt
+                0x00000000      0x164 build/default/debug/_ext/1623445232/Mc32DriverAdcAlt.o
+ .text.BSP_ReadADCAlt
+                0x00000000       0xf8 build/default/debug/_ext/1623445232/Mc32DriverAdcAlt.o
+ .text          0x00000000        0x0 build/default/debug/_ext/1623445232/Mc32DriverLcd.o
+ .data          0x00000000        0x0 build/default/debug/_ext/1623445232/Mc32DriverLcd.o
+ .bss           0x00000000        0x0 build/default/debug/_ext/1623445232/Mc32DriverLcd.o
+ .reginfo       0x00000000       0x18 build/default/debug/_ext/1623445232/Mc32DriverLcd.o
+ .rodata        0x00000000        0x8 build/default/debug/_ext/1623445232/Mc32DriverLcd.o
+ .text.lcd_init
+                0x00000000      0x174 build/default/debug/_ext/1623445232/Mc32DriverLcd.o
+ .text.lcd_read_byte
+                0x00000000      0x230 build/default/debug/_ext/1623445232/Mc32DriverLcd.o
+ .text.lcd_send_nibble
+                0x00000000       0xec build/default/debug/_ext/1623445232/Mc32DriverLcd.o
+ .text.lcd_send_byte
+                0x00000000       0xbc build/default/debug/_ext/1623445232/Mc32DriverLcd.o
+ .text.lcd_gotoxy
+                0x00000000       0x88 build/default/debug/_ext/1623445232/Mc32DriverLcd.o
+ .text.lcd_putc
+                0x00000000       0xc0 build/default/debug/_ext/1623445232/Mc32DriverLcd.o
+ .text.lcd_put_string_ram
+                0x00000000       0x68 build/default/debug/_ext/1623445232/Mc32DriverLcd.o
+ .text.lcd_getc
+                0x00000000       0x9c build/default/debug/_ext/1623445232/Mc32DriverLcd.o
+ .text.printf_lcd
+                0x00000000       0x6c build/default/debug/_ext/1623445232/Mc32DriverLcd.o
+ .text.lcd_ClearLine
+                0x00000000       0x98 build/default/debug/_ext/1623445232/Mc32DriverLcd.o
+ .text.lcd_bl_on
+                0x00000000       0x34 build/default/debug/_ext/1623445232/Mc32DriverLcd.o
+ .text.lcd_bl_off
+                0x00000000       0x30 build/default/debug/_ext/1623445232/Mc32DriverLcd.o
+ .text          0x00000000        0x0 build/default/debug/_ext/1623445232/Mc32CoreTimer.o
+ .data          0x00000000        0x0 build/default/debug/_ext/1623445232/Mc32CoreTimer.o
+ .bss           0x00000000        0x0 build/default/debug/_ext/1623445232/Mc32CoreTimer.o
+ .reginfo       0x00000000       0x18 build/default/debug/_ext/1623445232/Mc32CoreTimer.o
+ .text.OpenCoreTimer
+                0x00000000       0x44 build/default/debug/_ext/1623445232/Mc32CoreTimer.o
+ .text.ReadCoreTimer
+                0x00000000       0x2c build/default/debug/_ext/1623445232/Mc32CoreTimer.o
+ .text.UpdateCoreTimer
+                0x00000000       0x48 build/default/debug/_ext/1623445232/Mc32CoreTimer.o
+ .text.WriteCoreTimer
+                0x00000000       0x38 build/default/debug/_ext/1623445232/Mc32CoreTimer.o
+ .text          0x00000000        0x0 build/default/debug/_ext/1140991836/sys_int_pic32.o
+ .data          0x00000000        0x0 build/default/debug/_ext/1140991836/sys_int_pic32.o
+ .bss           0x00000000        0x0 build/default/debug/_ext/1140991836/sys_int_pic32.o
+ .reginfo       0x00000000       0x18 build/default/debug/_ext/1140991836/sys_int_pic32.o
+ .text.SYS_INT_StatusGetAndDisable
+                0x00000000       0x3c build/default/debug/_ext/1140991836/sys_int_pic32.o
+ .text.SYS_INT_StatusRestore
+                0x00000000       0x38 build/default/debug/_ext/1140991836/sys_int_pic32.o
+ .text.SYS_INT_Disable
+                0x00000000       0x48 build/default/debug/_ext/1140991836/sys_int_pic32.o
+ .text.SYS_INT_SourceDisable
+                0x00000000       0x70 build/default/debug/_ext/1140991836/sys_int_pic32.o
+ .text.SYS_INT_ExternalInterruptTriggerSet
+                0x00000000       0x68 build/default/debug/_ext/1140991836/sys_int_pic32.o
+ .text          0x00000000        0x0 build/default/debug/_ext/1360937237/gestPWM.o
+ .data          0x00000000        0x0 build/default/debug/_ext/1360937237/gestPWM.o
+ .bss           0x00000000        0x0 build/default/debug/_ext/1360937237/gestPWM.o
+ .reginfo       0x00000000       0x18 build/default/debug/_ext/1360937237/gestPWM.o
+ .text.GPWM_Initialize
+                0x00000000       0x24 build/default/debug/_ext/1360937237/gestPWM.o
+ .text.GPWM_GetSettings
+                0x00000000       0x24 build/default/debug/_ext/1360937237/gestPWM.o
+ .text.GPWM_DispSettings
+                0x00000000       0x24 build/default/debug/_ext/1360937237/gestPWM.o
+ .text.GPWM_ExecPWM
+                0x00000000       0x24 build/default/debug/_ext/1360937237/gestPWM.o
+ .text.GPWM_ExecPWMSoft
+                0x00000000       0x24 build/default/debug/_ext/1360937237/gestPWM.o
  .text          0x00000000        0x0 ..\..\..\..\..\..\..\bin\framework\peripheral\PIC32MX795F512L_peripherals.a(peripheral.o)
  .data          0x00000000        0x0 ..\..\..\..\..\..\..\bin\framework\peripheral\PIC32MX795F512L_peripherals.a(peripheral.o)
  .bss           0x00000000        0x0 ..\..\..\..\..\..\..\bin\framework\peripheral\PIC32MX795F512L_peripherals.a(peripheral.o)
@@ -7142,19 +7157,19 @@ Discarded input sections
  .text.PLIB_GLCD_CursorLUTGet
                 0x00000000        0x8 ..\..\..\..\..\..\..\bin\framework\peripheral\PIC32MX795F512L_peripherals.a(peripheral.o)
  .rodata        0x00000000        0x8 ..\..\..\..\..\..\..\bin\framework\peripheral\PIC32MX795F512L_peripherals.a(peripheral.o)
- .text          0x00000000        0x0 C:\Users\MOHZIT~1\AppData\Local\Temp\ccCsrWWk.o
- .data          0x00000000        0x0 C:\Users\MOHZIT~1\AppData\Local\Temp\ccCsrWWk.o
- .bss           0x00000000        0x0 C:\Users\MOHZIT~1\AppData\Local\Temp\ccCsrWWk.o
- .reginfo       0x00000000       0x18 C:\Users\MOHZIT~1\AppData\Local\Temp\ccCsrWWk.o
- .text          0x00000000        0x0 C:\Users\MOHZIT~1\AppData\Local\Temp\ccE6iEOF.o
- .data          0x00000000        0x0 C:\Users\MOHZIT~1\AppData\Local\Temp\ccE6iEOF.o
- .bss           0x00000000        0x0 C:\Users\MOHZIT~1\AppData\Local\Temp\ccE6iEOF.o
- .reginfo       0x00000000       0x18 C:\Users\MOHZIT~1\AppData\Local\Temp\ccE6iEOF.o
- .text          0x00000000        0x0 C:\Users\MOHZIT~1\AppData\Local\Temp\ccuUEZI6.o
- .data          0x00000000        0x0 C:\Users\MOHZIT~1\AppData\Local\Temp\ccuUEZI6.o
- .bss           0x00000000        0x0 C:\Users\MOHZIT~1\AppData\Local\Temp\ccuUEZI6.o
- .reginfo       0x00000000       0x18 C:\Users\MOHZIT~1\AppData\Local\Temp\ccuUEZI6.o
- .discard       0x00000000       0xd0 C:\Users\MOHZIT~1\AppData\Local\Temp\ccuUEZI6.o
+ .text          0x00000000        0x0 C:\Users\MOHZIT~1\AppData\Local\Temp\ccQJStjk.o
+ .data          0x00000000        0x0 C:\Users\MOHZIT~1\AppData\Local\Temp\ccQJStjk.o
+ .bss           0x00000000        0x0 C:\Users\MOHZIT~1\AppData\Local\Temp\ccQJStjk.o
+ .reginfo       0x00000000       0x18 C:\Users\MOHZIT~1\AppData\Local\Temp\ccQJStjk.o
+ .text          0x00000000        0x0 C:\Users\MOHZIT~1\AppData\Local\Temp\cctALCkp.o
+ .data          0x00000000        0x0 C:\Users\MOHZIT~1\AppData\Local\Temp\cctALCkp.o
+ .bss           0x00000000        0x0 C:\Users\MOHZIT~1\AppData\Local\Temp\cctALCkp.o
+ .reginfo       0x00000000       0x18 C:\Users\MOHZIT~1\AppData\Local\Temp\cctALCkp.o
+ .text          0x00000000        0x0 C:\Users\MOHZIT~1\AppData\Local\Temp\ccEefaJE.o
+ .data          0x00000000        0x0 C:\Users\MOHZIT~1\AppData\Local\Temp\ccEefaJE.o
+ .bss           0x00000000        0x0 C:\Users\MOHZIT~1\AppData\Local\Temp\ccEefaJE.o
+ .reginfo       0x00000000       0x18 C:\Users\MOHZIT~1\AppData\Local\Temp\ccEefaJE.o
+ .discard       0x00000000       0xd0 C:\Users\MOHZIT~1\AppData\Local\Temp\ccEefaJE.o
  .data          0x00000000        0x0 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\pic32_software_reset.o
  .bss           0x00000000        0x0 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\pic32_software_reset.o
  .reginfo       0x00000000       0x18 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\pic32_software_reset.o
@@ -7527,15 +7542,6 @@ configsfrs       0xbfc02ff0         0x00000010
 Linker script and memory map
 
 LOAD c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\debug-exception-return.o
-LOAD build/default/debug/_ext/1360937237/app.o
-LOAD build/default/debug/_ext/1360937237/main.o
-LOAD build/default/debug/_ext/1140991836/sys_int_pic32.o
-LOAD build/default/debug/_ext/1623445232/bsp.o
-LOAD build/default/debug/_ext/1623445232/Mc32Delays.o
-LOAD build/default/debug/_ext/1623445232/Mc32DriverAdc.o
-LOAD build/default/debug/_ext/1623445232/Mc32DriverAdcAlt.o
-LOAD build/default/debug/_ext/1623445232/Mc32DriverLcd.o
-LOAD build/default/debug/_ext/1623445232/Mc32CoreTimer.o
 LOAD build/default/debug/_ext/1047219354/drv_oc_mapping.o
 LOAD build/default/debug/_ext/1047219354/drv_oc_static.o
 LOAD build/default/debug/_ext/1407244131/drv_tmr_static.o
@@ -7548,14 +7554,24 @@ LOAD build/default/debug/_ext/1688732426/system_init.o
 LOAD build/default/debug/_ext/1688732426/system_interrupt.o
 LOAD build/default/debug/_ext/1688732426/system_exceptions.o
 LOAD build/default/debug/_ext/1688732426/system_tasks.o
+LOAD build/default/debug/_ext/1360937237/app.o
+LOAD build/default/debug/_ext/1360937237/main.o
+LOAD build/default/debug/_ext/1623445232/bsp.o
+LOAD build/default/debug/_ext/1623445232/Mc32Delays.o
+LOAD build/default/debug/_ext/1623445232/Mc32DriverAdc.o
+LOAD build/default/debug/_ext/1623445232/Mc32DriverAdcAlt.o
+LOAD build/default/debug/_ext/1623445232/Mc32DriverLcd.o
+LOAD build/default/debug/_ext/1623445232/Mc32CoreTimer.o
+LOAD build/default/debug/_ext/1140991836/sys_int_pic32.o
+LOAD build/default/debug/_ext/1360937237/gestPWM.o
 LOAD ..\..\..\..\..\..\..\bin\framework\peripheral\PIC32MX795F512L_peripherals.a
                 0x00000001                __MPLAB_BUILD = 0x1
                 0x00000001                __MPLAB_DEBUG = 0x1
                 0x00000001                __DEBUG = 0x1
                 0x00000000                _min_heap_size = 0x0
-LOAD C:\Users\MOHZIT~1\AppData\Local\Temp\ccCsrWWk.o
-LOAD C:\Users\MOHZIT~1\AppData\Local\Temp\ccE6iEOF.o
-LOAD C:\Users\MOHZIT~1\AppData\Local\Temp\ccuUEZI6.o
+LOAD C:\Users\MOHZIT~1\AppData\Local\Temp\ccQJStjk.o
+LOAD C:\Users\MOHZIT~1\AppData\Local\Temp\cctALCkp.o
+LOAD C:\Users\MOHZIT~1\AppData\Local\Temp\ccEefaJE.o
 LOAD c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\pic32_software_reset.o
                 0x00000400                PROVIDE (_min_stack_size, 0x400)
 START GROUP
@@ -7604,16 +7620,16 @@ END GROUP
 
 .reset          0xbfc00000      0x19c
  *(.reset)
- .reset         0xbfc00000        0x8 C:\Users\MOHZIT~1\AppData\Local\Temp\ccCsrWWk.o
+ .reset         0xbfc00000        0x8 C:\Users\MOHZIT~1\AppData\Local\Temp\ccQJStjk.o
                 0xbfc00000                _reset
  *(.reset.startup)
  .reset.startup
-                0xbfc00008      0x194 C:\Users\MOHZIT~1\AppData\Local\Temp\ccCsrWWk.o
+                0xbfc00008      0x194 C:\Users\MOHZIT~1\AppData\Local\Temp\ccQJStjk.o
                 0xbfc00008                _startup
 
 .bev_excpt      0xbfc00380       0x10
  *(.bev_handler)
- .bev_handler   0xbfc00380       0x10 C:\Users\MOHZIT~1\AppData\Local\Temp\ccCsrWWk.o
+ .bev_handler   0xbfc00380       0x10 C:\Users\MOHZIT~1\AppData\Local\Temp\ccQJStjk.o
 
 .dbg_excpt      0xbfc00480        0x0
                 0xbfc00480                . = (. + DEFINED (_DEBUGGER)?0x8:0x0)
@@ -7623,7 +7639,7 @@ END GROUP
 
 .app_excpt      0x9fc01180       0x10
  *(.gen_handler)
- .gen_handler   0x9fc01180       0x10 C:\Users\MOHZIT~1\AppData\Local\Temp\ccCsrWWk.o
+ .gen_handler   0x9fc01180       0x10 C:\Users\MOHZIT~1\AppData\Local\Temp\ccQJStjk.o
 
 .vector_0       0x9fc01200        0x8
  *(.vector_0)
@@ -8120,27 +8136,29 @@ END GROUP
                 0xa0000004                _data_end = .
                 0xa0000004                _bss_begin = .
 
-.sbss           0xa0000004       0x1c
+.sbss           0xa0000004       0x20
                 0xa0000004                _sbss_begin = .
  *(.dynsbss)
  *(.sbss .sbss.* .gnu.linkonce.sb.*)
  .sbss          0xa0000004        0x4 build/default/debug/_ext/1407244131/drv_tmr_static.o
  .sbss          0xa0000008        0xc build/default/debug/_ext/1688732426/system_exceptions.o
  *(.scommon)
- .scommon       0xa0000014        0x4 build/default/debug/_ext/1360937237/app.o
-                0xa0000014                appData
- .scommon       0xa0000018        0x8 build/default/debug/_ext/340578644/sys_devcon.o
-                0xa0000018                sysDevconObj
-                0xa0000020                _sbss_end = .
-                0xa0000020                . = ALIGN (0x4)
+ .scommon       0xa0000014        0x8 build/default/debug/_ext/340578644/sys_devcon.o
+                0xa0000014                sysDevconObj
+ .scommon       0xa000001c        0x4 build/default/debug/_ext/1360937237/app.o
+                0xa000001c                appData
+ .scommon       0xa0000020        0x4 build/default/debug/_ext/1360937237/gestPWM.o
+                0xa0000020                PWMData
+                0xa0000024                _sbss_end = .
+                0xa0000024                . = ALIGN (0x4)
 
-.bss            0xa0000020        0x0
+.bss            0xa0000024        0x0
  *(.dynbss)
  *(COMMON)
-                0xa0000020                . = ALIGN ((. != 0x0)?0x4:0x1)
-                0xa0000020                . = ALIGN (0x4)
-                0xa0000020                _end = .
-                0xa0000020                _bss_end = .
+                0xa0000024                . = ALIGN ((. != 0x0)?0x4:0x1)
+                0xa0000024                . = ALIGN (0x4)
+                0xa0000024                _end = .
+                0xa0000024                _bss_end = .
                 0x00020000                _bmxdudba_address = 0x20000
                 0x00020000                _bmxdupba_address = 0x20000
 
@@ -8161,51 +8179,52 @@ END GROUP
  *(.gptab.bss)
  *(.gptab.sbss)
 
-.mdebug.abi32   0xa0000020        0x0
+.mdebug.abi32   0xa0000024        0x0
  *(.mdebug.abi32)
- .mdebug.abi32  0xa0000020        0x0 build/default/debug/_ext/1360937237/app.o
- .mdebug.abi32  0xa0000020        0x0 build/default/debug/_ext/1360937237/main.o
- .mdebug.abi32  0xa0000020        0x0 build/default/debug/_ext/1140991836/sys_int_pic32.o
- .mdebug.abi32  0xa0000020        0x0 build/default/debug/_ext/1623445232/bsp.o
- .mdebug.abi32  0xa0000020        0x0 build/default/debug/_ext/1623445232/Mc32Delays.o
- .mdebug.abi32  0xa0000020        0x0 build/default/debug/_ext/1623445232/Mc32DriverAdc.o
- .mdebug.abi32  0xa0000020        0x0 build/default/debug/_ext/1623445232/Mc32DriverAdcAlt.o
- .mdebug.abi32  0xa0000020        0x0 build/default/debug/_ext/1623445232/Mc32DriverLcd.o
- .mdebug.abi32  0xa0000020        0x0 build/default/debug/_ext/1623445232/Mc32CoreTimer.o
- .mdebug.abi32  0xa0000020        0x0 build/default/debug/_ext/1047219354/drv_oc_mapping.o
- .mdebug.abi32  0xa0000020        0x0 build/default/debug/_ext/1047219354/drv_oc_static.o
- .mdebug.abi32  0xa0000020        0x0 build/default/debug/_ext/1407244131/drv_tmr_static.o
- .mdebug.abi32  0xa0000020        0x0 build/default/debug/_ext/1407244131/drv_tmr_mapping.o
- .mdebug.abi32  0xa0000020        0x0 build/default/debug/_ext/639803181/sys_clk_pic32mx.o
- .mdebug.abi32  0xa0000020        0x0 build/default/debug/_ext/340578644/sys_devcon.o
- .mdebug.abi32  0xa0000020        0x0 build/default/debug/_ext/340578644/sys_devcon_pic32mx.o
- .mdebug.abi32  0xa0000020        0x0 build/default/debug/_ext/822048611/sys_ports_static.o
- .mdebug.abi32  0xa0000020        0x0 build/default/debug/_ext/1688732426/system_init.o
- .mdebug.abi32  0xa0000020        0x0 build/default/debug/_ext/1688732426/system_interrupt.o
- .mdebug.abi32  0xa0000020        0x0 build/default/debug/_ext/1688732426/system_exceptions.o
- .mdebug.abi32  0xa0000020        0x0 build/default/debug/_ext/1688732426/system_tasks.o
- .mdebug.abi32  0xa0000020        0x0 ..\..\..\..\..\..\..\bin\framework\peripheral\PIC32MX795F512L_peripherals.a(peripheral.o)
- .mdebug.abi32  0xa0000020        0x0 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libpic32.a(default-bootstrap-exception-handler.o)
- .mdebug.abi32  0xa0000020        0x0 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libpic32.a(default-on-reset.o)
- .mdebug.abi32  0xa0000020        0x0 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libpic32.a(default-on-bootstrap.o)
- .mdebug.abi32  0xa0000020        0x0 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libpic32.a(defaultinterrupt.o)
- .mdebug.abi32  0xa0000020        0x0 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libc.a(vsprintf.o)
- .mdebug.abi32  0xa0000020        0x0 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libc.a(doprnt.o)
- .mdebug.abi32  0xa0000020        0x0 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libc.a(_fputc_simple.o)
- .mdebug.abi32  0xa0000020        0x0 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libc.a(ctype.o)
- .mdebug.abi32  0xa0000020        0x0 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libc.a(ldpowers.o)
- .mdebug.abi32  0xa0000020        0x0 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libc.a(_iob.o)
- .mdebug.abi32  0xa0000020        0x0 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libc.a(_flsbuf_simple.o)
- .mdebug.abi32  0xa0000020        0x0 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libe.a(_fixunsdfdi.o)
- .mdebug.abi32  0xa0000020        0x0 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libe.a(_orderdf2.o)
- .mdebug.abi32  0xa0000020        0x0 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libe.a(_fixdfdi.o)
- .mdebug.abi32  0xa0000020        0x0 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3\libgcc.a(_floatundidf.o)
- .mdebug.abi32  0xa0000020        0x0 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3\libgcc.a(_udivdi3.o)
- .mdebug.abi32  0xa0000020        0x0 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3\libgcc.a(_umoddi3.o)
- .mdebug.abi32  0xa0000020        0x0 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3\libgcc.a(floatunsidf.o)
- .mdebug.abi32  0xa0000020        0x0 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libpic32.a(write.o)
- .mdebug.abi32  0xa0000020        0x0 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libpic32.a(_mon_putc.o)
- .mdebug.abi32  0xa0000020        0x0 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libpic32.a(xc32_uart.o)
+ .mdebug.abi32  0xa0000024        0x0 build/default/debug/_ext/1047219354/drv_oc_mapping.o
+ .mdebug.abi32  0xa0000024        0x0 build/default/debug/_ext/1047219354/drv_oc_static.o
+ .mdebug.abi32  0xa0000024        0x0 build/default/debug/_ext/1407244131/drv_tmr_static.o
+ .mdebug.abi32  0xa0000024        0x0 build/default/debug/_ext/1407244131/drv_tmr_mapping.o
+ .mdebug.abi32  0xa0000024        0x0 build/default/debug/_ext/639803181/sys_clk_pic32mx.o
+ .mdebug.abi32  0xa0000024        0x0 build/default/debug/_ext/340578644/sys_devcon.o
+ .mdebug.abi32  0xa0000024        0x0 build/default/debug/_ext/340578644/sys_devcon_pic32mx.o
+ .mdebug.abi32  0xa0000024        0x0 build/default/debug/_ext/822048611/sys_ports_static.o
+ .mdebug.abi32  0xa0000024        0x0 build/default/debug/_ext/1688732426/system_init.o
+ .mdebug.abi32  0xa0000024        0x0 build/default/debug/_ext/1688732426/system_interrupt.o
+ .mdebug.abi32  0xa0000024        0x0 build/default/debug/_ext/1688732426/system_exceptions.o
+ .mdebug.abi32  0xa0000024        0x0 build/default/debug/_ext/1688732426/system_tasks.o
+ .mdebug.abi32  0xa0000024        0x0 build/default/debug/_ext/1360937237/app.o
+ .mdebug.abi32  0xa0000024        0x0 build/default/debug/_ext/1360937237/main.o
+ .mdebug.abi32  0xa0000024        0x0 build/default/debug/_ext/1623445232/bsp.o
+ .mdebug.abi32  0xa0000024        0x0 build/default/debug/_ext/1623445232/Mc32Delays.o
+ .mdebug.abi32  0xa0000024        0x0 build/default/debug/_ext/1623445232/Mc32DriverAdc.o
+ .mdebug.abi32  0xa0000024        0x0 build/default/debug/_ext/1623445232/Mc32DriverAdcAlt.o
+ .mdebug.abi32  0xa0000024        0x0 build/default/debug/_ext/1623445232/Mc32DriverLcd.o
+ .mdebug.abi32  0xa0000024        0x0 build/default/debug/_ext/1623445232/Mc32CoreTimer.o
+ .mdebug.abi32  0xa0000024        0x0 build/default/debug/_ext/1140991836/sys_int_pic32.o
+ .mdebug.abi32  0xa0000024        0x0 build/default/debug/_ext/1360937237/gestPWM.o
+ .mdebug.abi32  0xa0000024        0x0 ..\..\..\..\..\..\..\bin\framework\peripheral\PIC32MX795F512L_peripherals.a(peripheral.o)
+ .mdebug.abi32  0xa0000024        0x0 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libpic32.a(default-bootstrap-exception-handler.o)
+ .mdebug.abi32  0xa0000024        0x0 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libpic32.a(default-on-reset.o)
+ .mdebug.abi32  0xa0000024        0x0 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libpic32.a(default-on-bootstrap.o)
+ .mdebug.abi32  0xa0000024        0x0 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libpic32.a(defaultinterrupt.o)
+ .mdebug.abi32  0xa0000024        0x0 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libc.a(vsprintf.o)
+ .mdebug.abi32  0xa0000024        0x0 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libc.a(doprnt.o)
+ .mdebug.abi32  0xa0000024        0x0 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libc.a(_fputc_simple.o)
+ .mdebug.abi32  0xa0000024        0x0 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libc.a(ctype.o)
+ .mdebug.abi32  0xa0000024        0x0 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libc.a(ldpowers.o)
+ .mdebug.abi32  0xa0000024        0x0 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libc.a(_iob.o)
+ .mdebug.abi32  0xa0000024        0x0 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libc.a(_flsbuf_simple.o)
+ .mdebug.abi32  0xa0000024        0x0 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libe.a(_fixunsdfdi.o)
+ .mdebug.abi32  0xa0000024        0x0 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libe.a(_orderdf2.o)
+ .mdebug.abi32  0xa0000024        0x0 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libe.a(_fixdfdi.o)
+ .mdebug.abi32  0xa0000024        0x0 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3\libgcc.a(_floatundidf.o)
+ .mdebug.abi32  0xa0000024        0x0 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3\libgcc.a(_udivdi3.o)
+ .mdebug.abi32  0xa0000024        0x0 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3\libgcc.a(_umoddi3.o)
+ .mdebug.abi32  0xa0000024        0x0 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3\libgcc.a(floatunsidf.o)
+ .mdebug.abi32  0xa0000024        0x0 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libpic32.a(write.o)
+ .mdebug.abi32  0xa0000024        0x0 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libpic32.a(_mon_putc.o)
+ .mdebug.abi32  0xa0000024        0x0 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libpic32.a(xc32_uart.o)
 
 .mdebug.abiN32
  *(.mdebug.abiN32)
@@ -8248,17 +8267,8 @@ END GROUP
 
 .comment        0x00000000      0x205
  *(.comment)
- .comment       0x00000000       0x3c build/default/debug/_ext/1360937237/app.o
+ .comment       0x00000000       0x3c build/default/debug/_ext/1047219354/drv_oc_mapping.o
                                  0x3d (size before relaxing)
- .comment       0x00000000       0x3d build/default/debug/_ext/1360937237/main.o
- .comment       0x00000000       0x3d build/default/debug/_ext/1140991836/sys_int_pic32.o
- .comment       0x00000000       0x3d build/default/debug/_ext/1623445232/bsp.o
- .comment       0x00000000       0x3d build/default/debug/_ext/1623445232/Mc32Delays.o
- .comment       0x00000000       0x3d build/default/debug/_ext/1623445232/Mc32DriverAdc.o
- .comment       0x00000000       0x3d build/default/debug/_ext/1623445232/Mc32DriverAdcAlt.o
- .comment       0x00000000       0x3d build/default/debug/_ext/1623445232/Mc32DriverLcd.o
- .comment       0x00000000       0x3d build/default/debug/_ext/1623445232/Mc32CoreTimer.o
- .comment       0x00000000       0x3d build/default/debug/_ext/1047219354/drv_oc_mapping.o
  .comment       0x00000000       0x3d build/default/debug/_ext/1047219354/drv_oc_static.o
  .comment       0x00000000       0x3d build/default/debug/_ext/1407244131/drv_tmr_static.o
  .comment       0x00000000       0x3d build/default/debug/_ext/1407244131/drv_tmr_mapping.o
@@ -8270,6 +8280,16 @@ END GROUP
  .comment       0x00000000       0x3d build/default/debug/_ext/1688732426/system_interrupt.o
  .comment       0x00000000       0x3d build/default/debug/_ext/1688732426/system_exceptions.o
  .comment       0x00000000       0x3d build/default/debug/_ext/1688732426/system_tasks.o
+ .comment       0x00000000       0x3d build/default/debug/_ext/1360937237/app.o
+ .comment       0x00000000       0x3d build/default/debug/_ext/1360937237/main.o
+ .comment       0x00000000       0x3d build/default/debug/_ext/1623445232/bsp.o
+ .comment       0x00000000       0x3d build/default/debug/_ext/1623445232/Mc32Delays.o
+ .comment       0x00000000       0x3d build/default/debug/_ext/1623445232/Mc32DriverAdc.o
+ .comment       0x00000000       0x3d build/default/debug/_ext/1623445232/Mc32DriverAdcAlt.o
+ .comment       0x00000000       0x3d build/default/debug/_ext/1623445232/Mc32DriverLcd.o
+ .comment       0x00000000       0x3d build/default/debug/_ext/1623445232/Mc32CoreTimer.o
+ .comment       0x00000000       0x3d build/default/debug/_ext/1140991836/sys_int_pic32.o
+ .comment       0x00000000       0x3d build/default/debug/_ext/1360937237/gestPWM.o
  .comment       0x0000003c       0x3c ..\..\..\..\..\..\..\bin\framework\peripheral\PIC32MX795F512L_peripherals.a(peripheral.o)
                                  0x3d (size before relaxing)
  .comment       0x00000000       0x3d c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libpic32.a(default-bootstrap-exception-handler.o)
@@ -8310,337 +8330,345 @@ END GROUP
 .debug_sfnames
  *(.debug_sfnames)
 
-.debug_aranges  0x00000000      0xc18
+.debug_aranges  0x00000000      0xc58
  *(.debug_aranges)
  .debug_aranges
-                0x00000000       0x28 build/default/debug/_ext/1360937237/app.o
+                0x00000000       0x50 build/default/debug/_ext/1047219354/drv_oc_mapping.o
  .debug_aranges
-                0x00000028       0x20 build/default/debug/_ext/1360937237/main.o
+                0x00000050       0x88 build/default/debug/_ext/1047219354/drv_oc_static.o
  .debug_aranges
-                0x00000048       0x48 build/default/debug/_ext/1140991836/sys_int_pic32.o
+                0x000000d8      0x248 build/default/debug/_ext/1407244131/drv_tmr_static.o
  .debug_aranges
-                0x00000090       0x60 build/default/debug/_ext/1623445232/bsp.o
+                0x00000320      0x188 build/default/debug/_ext/1407244131/drv_tmr_mapping.o
  .debug_aranges
-                0x000000f0       0x48 build/default/debug/_ext/1623445232/Mc32Delays.o
+                0x000004a8       0x50 build/default/debug/_ext/639803181/sys_clk_pic32mx.o
  .debug_aranges
-                0x00000138       0x28 build/default/debug/_ext/1623445232/Mc32DriverAdc.o
+                0x000004f8       0x78 build/default/debug/_ext/340578644/sys_devcon.o
  .debug_aranges
-                0x00000160       0x28 build/default/debug/_ext/1623445232/Mc32DriverAdcAlt.o
+                0x00000570       0x20 build/default/debug/_ext/340578644/sys_devcon_pic32mx.o
  .debug_aranges
-                0x00000188       0x78 build/default/debug/_ext/1623445232/Mc32DriverLcd.o
+                0x00000590      0x148 build/default/debug/_ext/822048611/sys_ports_static.o
  .debug_aranges
-                0x00000200       0x38 build/default/debug/_ext/1623445232/Mc32CoreTimer.o
+                0x000006d8       0x20 build/default/debug/_ext/1688732426/system_init.o
  .debug_aranges
-                0x00000238       0x50 build/default/debug/_ext/1047219354/drv_oc_mapping.o
+                0x000006f8       0x38 build/default/debug/_ext/1688732426/system_interrupt.o
  .debug_aranges
-                0x00000288       0x88 build/default/debug/_ext/1047219354/drv_oc_static.o
+                0x00000730       0x20 build/default/debug/_ext/1688732426/system_exceptions.o
  .debug_aranges
-                0x00000310      0x248 build/default/debug/_ext/1407244131/drv_tmr_static.o
+                0x00000750       0x20 build/default/debug/_ext/1688732426/system_tasks.o
  .debug_aranges
-                0x00000558      0x188 build/default/debug/_ext/1407244131/drv_tmr_mapping.o
+                0x00000770       0x28 build/default/debug/_ext/1360937237/app.o
  .debug_aranges
-                0x000006e0       0x50 build/default/debug/_ext/639803181/sys_clk_pic32mx.o
+                0x00000798       0x20 build/default/debug/_ext/1360937237/main.o
  .debug_aranges
-                0x00000730       0x78 build/default/debug/_ext/340578644/sys_devcon.o
+                0x000007b8       0x60 build/default/debug/_ext/1623445232/bsp.o
  .debug_aranges
-                0x000007a8       0x20 build/default/debug/_ext/340578644/sys_devcon_pic32mx.o
+                0x00000818       0x48 build/default/debug/_ext/1623445232/Mc32Delays.o
  .debug_aranges
-                0x000007c8      0x148 build/default/debug/_ext/822048611/sys_ports_static.o
+                0x00000860       0x28 build/default/debug/_ext/1623445232/Mc32DriverAdc.o
  .debug_aranges
-                0x00000910       0x20 build/default/debug/_ext/1688732426/system_init.o
+                0x00000888       0x28 build/default/debug/_ext/1623445232/Mc32DriverAdcAlt.o
  .debug_aranges
-                0x00000930       0x38 build/default/debug/_ext/1688732426/system_interrupt.o
+                0x000008b0       0x78 build/default/debug/_ext/1623445232/Mc32DriverLcd.o
  .debug_aranges
-                0x00000968       0x20 build/default/debug/_ext/1688732426/system_exceptions.o
+                0x00000928       0x38 build/default/debug/_ext/1623445232/Mc32CoreTimer.o
  .debug_aranges
-                0x00000988       0x20 build/default/debug/_ext/1688732426/system_tasks.o
+                0x00000960       0x48 build/default/debug/_ext/1140991836/sys_int_pic32.o
  .debug_aranges
-                0x000009a8       0x40 C:\Users\MOHZIT~1\AppData\Local\Temp\ccCsrWWk.o
+                0x000009a8       0x40 build/default/debug/_ext/1360937237/gestPWM.o
  .debug_aranges
-                0x000009e8       0x20 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libpic32.a(default-bootstrap-exception-handler.o)
+                0x000009e8       0x40 C:\Users\MOHZIT~1\AppData\Local\Temp\ccQJStjk.o
  .debug_aranges
-                0x00000a08       0x20 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libpic32.a(default-on-reset.o)
+                0x00000a28       0x20 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libpic32.a(default-bootstrap-exception-handler.o)
  .debug_aranges
-                0x00000a28       0x20 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libpic32.a(default-on-bootstrap.o)
+                0x00000a48       0x20 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libpic32.a(default-on-reset.o)
  .debug_aranges
-                0x00000a48       0x20 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libpic32.a(defaultinterrupt.o)
+                0x00000a68       0x20 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libpic32.a(default-on-bootstrap.o)
  .debug_aranges
-                0x00000a68       0x20 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libc.a(vsprintf.o)
+                0x00000a88       0x20 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libpic32.a(defaultinterrupt.o)
  .debug_aranges
-                0x00000a88       0x30 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libc.a(doprnt.o)
+                0x00000aa8       0x20 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libc.a(vsprintf.o)
  .debug_aranges
-                0x00000ab8       0x20 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libc.a(_fputc_simple.o)
+                0x00000ac8       0x30 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libc.a(doprnt.o)
  .debug_aranges
-                0x00000ad8       0x20 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libc.a(_flsbuf_simple.o)
+                0x00000af8       0x20 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libc.a(_fputc_simple.o)
  .debug_aranges
-                0x00000af8       0x20 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libe.a(_fixunsdfdi.o)
+                0x00000b18       0x20 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libc.a(_flsbuf_simple.o)
  .debug_aranges
-                0x00000b18       0x20 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libe.a(_orderdf2.o)
+                0x00000b38       0x20 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libe.a(_fixunsdfdi.o)
  .debug_aranges
-                0x00000b38       0x20 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libe.a(_fixdfdi.o)
+                0x00000b58       0x20 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libe.a(_orderdf2.o)
  .debug_aranges
-                0x00000b58       0x20 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3\libgcc.a(_floatundidf.o)
+                0x00000b78       0x20 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libe.a(_fixdfdi.o)
  .debug_aranges
-                0x00000b78       0x20 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3\libgcc.a(_udivdi3.o)
+                0x00000b98       0x20 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3\libgcc.a(_floatundidf.o)
  .debug_aranges
-                0x00000b98       0x20 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3\libgcc.a(_umoddi3.o)
+                0x00000bb8       0x20 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3\libgcc.a(_udivdi3.o)
  .debug_aranges
-                0x00000bb8       0x20 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3\libgcc.a(floatunsidf.o)
+                0x00000bd8       0x20 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3\libgcc.a(_umoddi3.o)
  .debug_aranges
-                0x00000bd8       0x20 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libpic32.a(write.o)
+                0x00000bf8       0x20 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3\libgcc.a(floatunsidf.o)
  .debug_aranges
-                0x00000bf8       0x20 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libpic32.a(_mon_putc.o)
+                0x00000c18       0x20 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libpic32.a(write.o)
+ .debug_aranges
+                0x00000c38       0x20 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libpic32.a(_mon_putc.o)
 
 .debug_pubnames
  *(.debug_pubnames)
 
-.debug_info     0x00000000    0x1aab2
+.debug_info     0x00000000    0x1ad7f
  *(.debug_info .gnu.linkonce.wi.*)
- .debug_info    0x00000000      0xbc0 build/default/debug/_ext/1360937237/app.o
- .debug_info    0x00000bc0      0x1a6 build/default/debug/_ext/1360937237/main.o
- .debug_info    0x00000d66     0x130a build/default/debug/_ext/1140991836/sys_int_pic32.o
- .debug_info    0x00002070     0x19cf build/default/debug/_ext/1623445232/bsp.o
- .debug_info    0x00003a3f      0x2dd build/default/debug/_ext/1623445232/Mc32Delays.o
- .debug_info    0x00003d1c     0x10b3 build/default/debug/_ext/1623445232/Mc32DriverAdc.o
- .debug_info    0x00004dcf     0x13e8 build/default/debug/_ext/1623445232/Mc32DriverAdcAlt.o
- .debug_info    0x000061b7      0xf0b build/default/debug/_ext/1623445232/Mc32DriverLcd.o
- .debug_info    0x000070c2      0x245 build/default/debug/_ext/1623445232/Mc32CoreTimer.o
- .debug_info    0x00007307      0xec1 build/default/debug/_ext/1047219354/drv_oc_mapping.o
- .debug_info    0x000081c8      0xa25 build/default/debug/_ext/1047219354/drv_oc_static.o
- .debug_info    0x00008bed     0x407d build/default/debug/_ext/1407244131/drv_tmr_static.o
- .debug_info    0x0000cc6a     0x22e0 build/default/debug/_ext/1407244131/drv_tmr_mapping.o
- .debug_info    0x0000ef4a     0x125b build/default/debug/_ext/639803181/sys_clk_pic32mx.o
- .debug_info    0x000101a5     0x1545 build/default/debug/_ext/340578644/sys_devcon.o
- .debug_info    0x000116ea      0xe95 build/default/debug/_ext/340578644/sys_devcon_pic32mx.o
- .debug_info    0x0001257f     0x2d23 build/default/debug/_ext/822048611/sys_ports_static.o
- .debug_info    0x000152a2     0x1149 build/default/debug/_ext/1688732426/system_init.o
- .debug_info    0x000163eb     0x1442 build/default/debug/_ext/1688732426/system_interrupt.o
- .debug_info    0x0001782d      0xb99 build/default/debug/_ext/1688732426/system_exceptions.o
- .debug_info    0x000183c6      0x948 build/default/debug/_ext/1688732426/system_tasks.o
- .debug_info    0x00018d0e       0xc4 C:\Users\MOHZIT~1\AppData\Local\Temp\ccCsrWWk.o
- .debug_info    0x00018dd2       0xf4 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libpic32.a(default-bootstrap-exception-handler.o)
- .debug_info    0x00018ec6       0xcd c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libpic32.a(default-on-reset.o)
- .debug_info    0x00018f93       0xd5 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libpic32.a(default-on-bootstrap.o)
- .debug_info    0x00019068       0xe7 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libpic32.a(defaultinterrupt.o)
- .debug_info    0x0001914f       0xc8 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libc.a(vsprintf.o)
- .debug_info    0x00019217       0xfe c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libc.a(doprnt.o)
- .debug_info    0x00019315       0xc2 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libc.a(_fputc_simple.o)
- .debug_info    0x000193d7       0xc5 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libc.a(_flsbuf_simple.o)
- .debug_info    0x0001949c       0xce c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libe.a(_fixunsdfdi.o)
- .debug_info    0x0001956a       0xba c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libe.a(_orderdf2.o)
- .debug_info    0x00019624       0xb9 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libe.a(_fixdfdi.o)
- .debug_info    0x000196dd      0x245 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3\libgcc.a(_floatundidf.o)
- .debug_info    0x00019922      0x74b c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3\libgcc.a(_udivdi3.o)
- .debug_info    0x0001a06d      0x788 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3\libgcc.a(_umoddi3.o)
- .debug_info    0x0001a7f5      0x137 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3\libgcc.a(floatunsidf.o)
- .debug_info    0x0001a92c       0xbf c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libpic32.a(write.o)
- .debug_info    0x0001a9eb       0xc7 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libpic32.a(_mon_putc.o)
+ .debug_info    0x00000000      0xec1 build/default/debug/_ext/1047219354/drv_oc_mapping.o
+ .debug_info    0x00000ec1      0xa25 build/default/debug/_ext/1047219354/drv_oc_static.o
+ .debug_info    0x000018e6     0x407d build/default/debug/_ext/1407244131/drv_tmr_static.o
+ .debug_info    0x00005963     0x22e0 build/default/debug/_ext/1407244131/drv_tmr_mapping.o
+ .debug_info    0x00007c43     0x125b build/default/debug/_ext/639803181/sys_clk_pic32mx.o
+ .debug_info    0x00008e9e     0x1545 build/default/debug/_ext/340578644/sys_devcon.o
+ .debug_info    0x0000a3e3      0xe95 build/default/debug/_ext/340578644/sys_devcon_pic32mx.o
+ .debug_info    0x0000b278     0x2d23 build/default/debug/_ext/822048611/sys_ports_static.o
+ .debug_info    0x0000df9b     0x1149 build/default/debug/_ext/1688732426/system_init.o
+ .debug_info    0x0000f0e4     0x1442 build/default/debug/_ext/1688732426/system_interrupt.o
+ .debug_info    0x00010526      0xb99 build/default/debug/_ext/1688732426/system_exceptions.o
+ .debug_info    0x000110bf      0x948 build/default/debug/_ext/1688732426/system_tasks.o
+ .debug_info    0x00011a07      0xbc0 build/default/debug/_ext/1360937237/app.o
+ .debug_info    0x000125c7      0x1a6 build/default/debug/_ext/1360937237/main.o
+ .debug_info    0x0001276d     0x19cf build/default/debug/_ext/1623445232/bsp.o
+ .debug_info    0x0001413c      0x2dd build/default/debug/_ext/1623445232/Mc32Delays.o
+ .debug_info    0x00014419     0x10b3 build/default/debug/_ext/1623445232/Mc32DriverAdc.o
+ .debug_info    0x000154cc     0x13e8 build/default/debug/_ext/1623445232/Mc32DriverAdcAlt.o
+ .debug_info    0x000168b4      0xf0b build/default/debug/_ext/1623445232/Mc32DriverLcd.o
+ .debug_info    0x000177bf      0x245 build/default/debug/_ext/1623445232/Mc32CoreTimer.o
+ .debug_info    0x00017a04     0x130a build/default/debug/_ext/1140991836/sys_int_pic32.o
+ .debug_info    0x00018d0e      0x2cd build/default/debug/_ext/1360937237/gestPWM.o
+ .debug_info    0x00018fdb       0xc4 C:\Users\MOHZIT~1\AppData\Local\Temp\ccQJStjk.o
+ .debug_info    0x0001909f       0xf4 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libpic32.a(default-bootstrap-exception-handler.o)
+ .debug_info    0x00019193       0xcd c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libpic32.a(default-on-reset.o)
+ .debug_info    0x00019260       0xd5 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libpic32.a(default-on-bootstrap.o)
+ .debug_info    0x00019335       0xe7 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libpic32.a(defaultinterrupt.o)
+ .debug_info    0x0001941c       0xc8 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libc.a(vsprintf.o)
+ .debug_info    0x000194e4       0xfe c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libc.a(doprnt.o)
+ .debug_info    0x000195e2       0xc2 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libc.a(_fputc_simple.o)
+ .debug_info    0x000196a4       0xc5 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libc.a(_flsbuf_simple.o)
+ .debug_info    0x00019769       0xce c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libe.a(_fixunsdfdi.o)
+ .debug_info    0x00019837       0xba c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libe.a(_orderdf2.o)
+ .debug_info    0x000198f1       0xb9 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libe.a(_fixdfdi.o)
+ .debug_info    0x000199aa      0x245 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3\libgcc.a(_floatundidf.o)
+ .debug_info    0x00019bef      0x74b c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3\libgcc.a(_udivdi3.o)
+ .debug_info    0x0001a33a      0x788 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3\libgcc.a(_umoddi3.o)
+ .debug_info    0x0001aac2      0x137 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3\libgcc.a(floatunsidf.o)
+ .debug_info    0x0001abf9       0xbf c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libpic32.a(write.o)
+ .debug_info    0x0001acb8       0xc7 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libpic32.a(_mon_putc.o)
 
-.debug_abbrev   0x00000000     0x25be
+.debug_abbrev   0x00000000     0x264b
  *(.debug_abbrev)
- .debug_abbrev  0x00000000      0x12a build/default/debug/_ext/1360937237/app.o
- .debug_abbrev  0x0000012a       0x93 build/default/debug/_ext/1360937237/main.o
- .debug_abbrev  0x000001bd      0x198 build/default/debug/_ext/1140991836/sys_int_pic32.o
- .debug_abbrev  0x00000355      0x1c8 build/default/debug/_ext/1623445232/bsp.o
- .debug_abbrev  0x0000051d       0xb3 build/default/debug/_ext/1623445232/Mc32Delays.o
- .debug_abbrev  0x000005d0      0x141 build/default/debug/_ext/1623445232/Mc32DriverAdc.o
- .debug_abbrev  0x00000711      0x143 build/default/debug/_ext/1623445232/Mc32DriverAdcAlt.o
- .debug_abbrev  0x00000854      0x24c build/default/debug/_ext/1623445232/Mc32DriverLcd.o
- .debug_abbrev  0x00000aa0       0x98 build/default/debug/_ext/1623445232/Mc32CoreTimer.o
- .debug_abbrev  0x00000b38      0x1b1 build/default/debug/_ext/1047219354/drv_oc_mapping.o
- .debug_abbrev  0x00000ce9       0xda build/default/debug/_ext/1047219354/drv_oc_static.o
- .debug_abbrev  0x00000dc3      0x2eb build/default/debug/_ext/1407244131/drv_tmr_static.o
- .debug_abbrev  0x000010ae      0x2ce build/default/debug/_ext/1407244131/drv_tmr_mapping.o
- .debug_abbrev  0x0000137c      0x203 build/default/debug/_ext/639803181/sys_clk_pic32mx.o
- .debug_abbrev  0x0000157f      0x273 build/default/debug/_ext/340578644/sys_devcon.o
- .debug_abbrev  0x000017f2      0x1b7 build/default/debug/_ext/340578644/sys_devcon_pic32mx.o
- .debug_abbrev  0x000019a9      0x1ec build/default/debug/_ext/822048611/sys_ports_static.o
- .debug_abbrev  0x00001b95      0x1da build/default/debug/_ext/1688732426/system_init.o
- .debug_abbrev  0x00001d6f       0xfc build/default/debug/_ext/1688732426/system_interrupt.o
- .debug_abbrev  0x00001e6b       0xf5 build/default/debug/_ext/1688732426/system_exceptions.o
- .debug_abbrev  0x00001f60       0xd3 build/default/debug/_ext/1688732426/system_tasks.o
- .debug_abbrev  0x00002033       0x12 C:\Users\MOHZIT~1\AppData\Local\Temp\ccCsrWWk.o
- .debug_abbrev  0x00002045       0x28 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libpic32.a(default-bootstrap-exception-handler.o)
- .debug_abbrev  0x0000206d       0x28 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libpic32.a(default-on-reset.o)
- .debug_abbrev  0x00002095       0x28 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libpic32.a(default-on-bootstrap.o)
- .debug_abbrev  0x000020bd       0x28 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libpic32.a(defaultinterrupt.o)
- .debug_abbrev  0x000020e5       0x28 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libc.a(vsprintf.o)
- .debug_abbrev  0x0000210d       0x45 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libc.a(doprnt.o)
- .debug_abbrev  0x00002152       0x28 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libc.a(_fputc_simple.o)
- .debug_abbrev  0x0000217a       0x28 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libc.a(_flsbuf_simple.o)
- .debug_abbrev  0x000021a2       0x37 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libe.a(_fixunsdfdi.o)
- .debug_abbrev  0x000021d9       0x28 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libe.a(_orderdf2.o)
- .debug_abbrev  0x00002201       0x28 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libe.a(_fixdfdi.o)
- .debug_abbrev  0x00002229       0x64 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3\libgcc.a(_floatundidf.o)
- .debug_abbrev  0x0000228d      0x138 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3\libgcc.a(_udivdi3.o)
- .debug_abbrev  0x000023c5      0x147 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3\libgcc.a(_umoddi3.o)
- .debug_abbrev  0x0000250c       0x62 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3\libgcc.a(floatunsidf.o)
- .debug_abbrev  0x0000256e       0x28 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libpic32.a(write.o)
- .debug_abbrev  0x00002596       0x28 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libpic32.a(_mon_putc.o)
+ .debug_abbrev  0x00000000      0x1b1 build/default/debug/_ext/1047219354/drv_oc_mapping.o
+ .debug_abbrev  0x000001b1       0xda build/default/debug/_ext/1047219354/drv_oc_static.o
+ .debug_abbrev  0x0000028b      0x2eb build/default/debug/_ext/1407244131/drv_tmr_static.o
+ .debug_abbrev  0x00000576      0x2ce build/default/debug/_ext/1407244131/drv_tmr_mapping.o
+ .debug_abbrev  0x00000844      0x203 build/default/debug/_ext/639803181/sys_clk_pic32mx.o
+ .debug_abbrev  0x00000a47      0x273 build/default/debug/_ext/340578644/sys_devcon.o
+ .debug_abbrev  0x00000cba      0x1b7 build/default/debug/_ext/340578644/sys_devcon_pic32mx.o
+ .debug_abbrev  0x00000e71      0x1ec build/default/debug/_ext/822048611/sys_ports_static.o
+ .debug_abbrev  0x0000105d      0x1da build/default/debug/_ext/1688732426/system_init.o
+ .debug_abbrev  0x00001237       0xfc build/default/debug/_ext/1688732426/system_interrupt.o
+ .debug_abbrev  0x00001333       0xf5 build/default/debug/_ext/1688732426/system_exceptions.o
+ .debug_abbrev  0x00001428       0xd3 build/default/debug/_ext/1688732426/system_tasks.o
+ .debug_abbrev  0x000014fb      0x12a build/default/debug/_ext/1360937237/app.o
+ .debug_abbrev  0x00001625       0x93 build/default/debug/_ext/1360937237/main.o
+ .debug_abbrev  0x000016b8      0x1c8 build/default/debug/_ext/1623445232/bsp.o
+ .debug_abbrev  0x00001880       0xb3 build/default/debug/_ext/1623445232/Mc32Delays.o
+ .debug_abbrev  0x00001933      0x141 build/default/debug/_ext/1623445232/Mc32DriverAdc.o
+ .debug_abbrev  0x00001a74      0x143 build/default/debug/_ext/1623445232/Mc32DriverAdcAlt.o
+ .debug_abbrev  0x00001bb7      0x24c build/default/debug/_ext/1623445232/Mc32DriverLcd.o
+ .debug_abbrev  0x00001e03       0x98 build/default/debug/_ext/1623445232/Mc32CoreTimer.o
+ .debug_abbrev  0x00001e9b      0x198 build/default/debug/_ext/1140991836/sys_int_pic32.o
+ .debug_abbrev  0x00002033       0x8d build/default/debug/_ext/1360937237/gestPWM.o
+ .debug_abbrev  0x000020c0       0x12 C:\Users\MOHZIT~1\AppData\Local\Temp\ccQJStjk.o
+ .debug_abbrev  0x000020d2       0x28 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libpic32.a(default-bootstrap-exception-handler.o)
+ .debug_abbrev  0x000020fa       0x28 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libpic32.a(default-on-reset.o)
+ .debug_abbrev  0x00002122       0x28 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libpic32.a(default-on-bootstrap.o)
+ .debug_abbrev  0x0000214a       0x28 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libpic32.a(defaultinterrupt.o)
+ .debug_abbrev  0x00002172       0x28 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libc.a(vsprintf.o)
+ .debug_abbrev  0x0000219a       0x45 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libc.a(doprnt.o)
+ .debug_abbrev  0x000021df       0x28 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libc.a(_fputc_simple.o)
+ .debug_abbrev  0x00002207       0x28 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libc.a(_flsbuf_simple.o)
+ .debug_abbrev  0x0000222f       0x37 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libe.a(_fixunsdfdi.o)
+ .debug_abbrev  0x00002266       0x28 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libe.a(_orderdf2.o)
+ .debug_abbrev  0x0000228e       0x28 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libe.a(_fixdfdi.o)
+ .debug_abbrev  0x000022b6       0x64 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3\libgcc.a(_floatundidf.o)
+ .debug_abbrev  0x0000231a      0x138 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3\libgcc.a(_udivdi3.o)
+ .debug_abbrev  0x00002452      0x147 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3\libgcc.a(_umoddi3.o)
+ .debug_abbrev  0x00002599       0x62 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3\libgcc.a(floatunsidf.o)
+ .debug_abbrev  0x000025fb       0x28 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libpic32.a(write.o)
+ .debug_abbrev  0x00002623       0x28 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libpic32.a(_mon_putc.o)
 
-.debug_line     0x00000000     0x4e8d
+.debug_line     0x00000000     0x4f9e
  *(.debug_line)
- .debug_line    0x00000000      0x1ee build/default/debug/_ext/1360937237/app.o
- .debug_line    0x000001ee       0xba build/default/debug/_ext/1360937237/main.o
- .debug_line    0x000002a8      0x228 build/default/debug/_ext/1140991836/sys_int_pic32.o
- .debug_line    0x000004d0      0x29c build/default/debug/_ext/1623445232/bsp.o
- .debug_line    0x0000076c      0x13d build/default/debug/_ext/1623445232/Mc32Delays.o
- .debug_line    0x000008a9      0x205 build/default/debug/_ext/1623445232/Mc32DriverAdc.o
- .debug_line    0x00000aae      0x212 build/default/debug/_ext/1623445232/Mc32DriverAdcAlt.o
- .debug_line    0x00000cc0      0x33f build/default/debug/_ext/1623445232/Mc32DriverLcd.o
- .debug_line    0x00000fff       0xf2 build/default/debug/_ext/1623445232/Mc32CoreTimer.o
- .debug_line    0x000010f1      0x30d build/default/debug/_ext/1047219354/drv_oc_mapping.o
- .debug_line    0x000013fe      0x24e build/default/debug/_ext/1047219354/drv_oc_static.o
- .debug_line    0x0000164c      0x939 build/default/debug/_ext/1407244131/drv_tmr_static.o
- .debug_line    0x00001f85      0x78f build/default/debug/_ext/1407244131/drv_tmr_mapping.o
- .debug_line    0x00002714      0x347 build/default/debug/_ext/639803181/sys_clk_pic32mx.o
- .debug_line    0x00002a5b      0x520 build/default/debug/_ext/340578644/sys_devcon.o
- .debug_line    0x00002f7b      0x375 build/default/debug/_ext/340578644/sys_devcon_pic32mx.o
- .debug_line    0x000032f0      0x585 build/default/debug/_ext/822048611/sys_ports_static.o
- .debug_line    0x00003875      0x513 build/default/debug/_ext/1688732426/system_init.o
- .debug_line    0x00003d88      0x1f4 build/default/debug/_ext/1688732426/system_interrupt.o
- .debug_line    0x00003f7c      0x1ee build/default/debug/_ext/1688732426/system_exceptions.o
- .debug_line    0x0000416a      0x193 build/default/debug/_ext/1688732426/system_tasks.o
- .debug_line    0x000042fd      0x152 C:\Users\MOHZIT~1\AppData\Local\Temp\ccCsrWWk.o
- .debug_line    0x0000444f       0xa6 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libpic32.a(default-bootstrap-exception-handler.o)
- .debug_line    0x000044f5       0x93 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libpic32.a(default-on-reset.o)
- .debug_line    0x00004588       0x97 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libpic32.a(default-on-bootstrap.o)
- .debug_line    0x0000461f       0xa5 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libpic32.a(defaultinterrupt.o)
- .debug_line    0x000046c4       0x80 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libc.a(vsprintf.o)
- .debug_line    0x00004744       0x7e c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libc.a(doprnt.o)
- .debug_line    0x000047c2       0x7d c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libc.a(_fputc_simple.o)
- .debug_line    0x0000483f        0x0 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libc.a(ctype.o)
- .debug_line    0x0000483f        0x0 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libc.a(ldpowers.o)
- .debug_line    0x0000483f        0x0 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libc.a(_iob.o)
- .debug_line    0x0000483f       0x7e c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libc.a(_flsbuf_simple.o)
- .debug_line    0x000048bd       0x82 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libe.a(_fixunsdfdi.o)
- .debug_line    0x0000493f       0x81 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libe.a(_orderdf2.o)
- .debug_line    0x000049c0       0x81 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libe.a(_fixdfdi.o)
- .debug_line    0x00004a41       0xa5 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3\libgcc.a(_floatundidf.o)
- .debug_line    0x00004ae6       0xf7 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3\libgcc.a(_udivdi3.o)
- .debug_line    0x00004bdd      0x109 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3\libgcc.a(_umoddi3.o)
- .debug_line    0x00004ce6       0x93 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3\libgcc.a(floatunsidf.o)
- .debug_line    0x00004d79       0x88 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libpic32.a(write.o)
- .debug_line    0x00004e01       0x8c c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libpic32.a(_mon_putc.o)
- .debug_line    0x00004e8d        0x0 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libpic32.a(xc32_uart.o)
+ .debug_line    0x00000000      0x30d build/default/debug/_ext/1047219354/drv_oc_mapping.o
+ .debug_line    0x0000030d      0x24e build/default/debug/_ext/1047219354/drv_oc_static.o
+ .debug_line    0x0000055b      0x939 build/default/debug/_ext/1407244131/drv_tmr_static.o
+ .debug_line    0x00000e94      0x78f build/default/debug/_ext/1407244131/drv_tmr_mapping.o
+ .debug_line    0x00001623      0x347 build/default/debug/_ext/639803181/sys_clk_pic32mx.o
+ .debug_line    0x0000196a      0x520 build/default/debug/_ext/340578644/sys_devcon.o
+ .debug_line    0x00001e8a      0x375 build/default/debug/_ext/340578644/sys_devcon_pic32mx.o
+ .debug_line    0x000021ff      0x585 build/default/debug/_ext/822048611/sys_ports_static.o
+ .debug_line    0x00002784      0x513 build/default/debug/_ext/1688732426/system_init.o
+ .debug_line    0x00002c97      0x1f4 build/default/debug/_ext/1688732426/system_interrupt.o
+ .debug_line    0x00002e8b      0x1ee build/default/debug/_ext/1688732426/system_exceptions.o
+ .debug_line    0x00003079      0x193 build/default/debug/_ext/1688732426/system_tasks.o
+ .debug_line    0x0000320c      0x1ee build/default/debug/_ext/1360937237/app.o
+ .debug_line    0x000033fa       0xba build/default/debug/_ext/1360937237/main.o
+ .debug_line    0x000034b4      0x29c build/default/debug/_ext/1623445232/bsp.o
+ .debug_line    0x00003750      0x13d build/default/debug/_ext/1623445232/Mc32Delays.o
+ .debug_line    0x0000388d      0x205 build/default/debug/_ext/1623445232/Mc32DriverAdc.o
+ .debug_line    0x00003a92      0x212 build/default/debug/_ext/1623445232/Mc32DriverAdcAlt.o
+ .debug_line    0x00003ca4      0x33f build/default/debug/_ext/1623445232/Mc32DriverLcd.o
+ .debug_line    0x00003fe3       0xf2 build/default/debug/_ext/1623445232/Mc32CoreTimer.o
+ .debug_line    0x000040d5      0x228 build/default/debug/_ext/1140991836/sys_int_pic32.o
+ .debug_line    0x000042fd      0x111 build/default/debug/_ext/1360937237/gestPWM.o
+ .debug_line    0x0000440e      0x152 C:\Users\MOHZIT~1\AppData\Local\Temp\ccQJStjk.o
+ .debug_line    0x00004560       0xa6 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libpic32.a(default-bootstrap-exception-handler.o)
+ .debug_line    0x00004606       0x93 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libpic32.a(default-on-reset.o)
+ .debug_line    0x00004699       0x97 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libpic32.a(default-on-bootstrap.o)
+ .debug_line    0x00004730       0xa5 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libpic32.a(defaultinterrupt.o)
+ .debug_line    0x000047d5       0x80 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libc.a(vsprintf.o)
+ .debug_line    0x00004855       0x7e c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libc.a(doprnt.o)
+ .debug_line    0x000048d3       0x7d c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libc.a(_fputc_simple.o)
+ .debug_line    0x00004950        0x0 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libc.a(ctype.o)
+ .debug_line    0x00004950        0x0 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libc.a(ldpowers.o)
+ .debug_line    0x00004950        0x0 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libc.a(_iob.o)
+ .debug_line    0x00004950       0x7e c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libc.a(_flsbuf_simple.o)
+ .debug_line    0x000049ce       0x82 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libe.a(_fixunsdfdi.o)
+ .debug_line    0x00004a50       0x81 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libe.a(_orderdf2.o)
+ .debug_line    0x00004ad1       0x81 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libe.a(_fixdfdi.o)
+ .debug_line    0x00004b52       0xa5 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3\libgcc.a(_floatundidf.o)
+ .debug_line    0x00004bf7       0xf7 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3\libgcc.a(_udivdi3.o)
+ .debug_line    0x00004cee      0x109 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3\libgcc.a(_umoddi3.o)
+ .debug_line    0x00004df7       0x93 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3\libgcc.a(floatunsidf.o)
+ .debug_line    0x00004e8a       0x88 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libpic32.a(write.o)
+ .debug_line    0x00004f12       0x8c c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libpic32.a(_mon_putc.o)
+ .debug_line    0x00004f9e        0x0 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libpic32.a(xc32_uart.o)
 
-.debug_frame    0x00000000     0x2714
+.debug_frame    0x00000000     0x27c4
  *(.debug_frame)
- .debug_frame   0x00000000       0x50 build/default/debug/_ext/1360937237/app.o
- .debug_frame   0x00000050       0x2c build/default/debug/_ext/1360937237/main.o
- .debug_frame   0x0000007c       0xe8 build/default/debug/_ext/1140991836/sys_int_pic32.o
- .debug_frame   0x00000164      0x150 build/default/debug/_ext/1623445232/bsp.o
- .debug_frame   0x000002b4       0xe0 build/default/debug/_ext/1623445232/Mc32Delays.o
- .debug_frame   0x00000394       0x58 build/default/debug/_ext/1623445232/Mc32DriverAdc.o
- .debug_frame   0x000003ec       0x58 build/default/debug/_ext/1623445232/Mc32DriverAdcAlt.o
- .debug_frame   0x00000444      0x1b8 build/default/debug/_ext/1623445232/Mc32DriverLcd.o
- .debug_frame   0x000005fc       0xa0 build/default/debug/_ext/1623445232/Mc32CoreTimer.o
- .debug_frame   0x0000069c      0x108 build/default/debug/_ext/1047219354/drv_oc_mapping.o
- .debug_frame   0x000007a4      0x208 build/default/debug/_ext/1047219354/drv_oc_static.o
- .debug_frame   0x000009ac      0x9c8 build/default/debug/_ext/1407244131/drv_tmr_static.o
- .debug_frame   0x00001374      0x630 build/default/debug/_ext/1407244131/drv_tmr_mapping.o
- .debug_frame   0x000019a4      0x100 build/default/debug/_ext/639803181/sys_clk_pic32mx.o
- .debug_frame   0x00001aa4      0x1ac build/default/debug/_ext/340578644/sys_devcon.o
- .debug_frame   0x00001c50       0x34 build/default/debug/_ext/340578644/sys_devcon_pic32mx.o
- .debug_frame   0x00001c84      0x540 build/default/debug/_ext/822048611/sys_ports_static.o
- .debug_frame   0x000021c4       0x34 build/default/debug/_ext/1688732426/system_init.o
- .debug_frame   0x000021f8      0x190 build/default/debug/_ext/1688732426/system_interrupt.o
- .debug_frame   0x00002388       0x2c build/default/debug/_ext/1688732426/system_exceptions.o
- .debug_frame   0x000023b4       0x34 build/default/debug/_ext/1688732426/system_tasks.o
- .debug_frame   0x000023e8       0x2c c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libpic32.a(default-bootstrap-exception-handler.o)
- .debug_frame   0x00002414       0x20 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libpic32.a(default-on-reset.o)
- .debug_frame   0x00002434       0x20 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libpic32.a(default-on-bootstrap.o)
- .debug_frame   0x00002454       0x20 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libpic32.a(defaultinterrupt.o)
- .debug_frame   0x00002474       0x2c c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libc.a(vsprintf.o)
- .debug_frame   0x000024a0       0x9c c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libc.a(doprnt.o)
- .debug_frame   0x0000253c       0x30 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libc.a(_fputc_simple.o)
- .debug_frame   0x0000256c       0x38 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libc.a(_flsbuf_simple.o)
- .debug_frame   0x000025a4       0x34 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libe.a(_fixunsdfdi.o)
- .debug_frame   0x000025d8       0x20 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libe.a(_orderdf2.o)
- .debug_frame   0x000025f8       0x20 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libe.a(_fixdfdi.o)
- .debug_frame   0x00002618       0x2c c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3\libgcc.a(_floatundidf.o)
- .debug_frame   0x00002644       0x20 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3\libgcc.a(_udivdi3.o)
- .debug_frame   0x00002664       0x20 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3\libgcc.a(_umoddi3.o)
- .debug_frame   0x00002684       0x2c c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3\libgcc.a(floatunsidf.o)
- .debug_frame   0x000026b0       0x38 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libpic32.a(write.o)
- .debug_frame   0x000026e8       0x2c c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libpic32.a(_mon_putc.o)
+ .debug_frame   0x00000000      0x108 build/default/debug/_ext/1047219354/drv_oc_mapping.o
+ .debug_frame   0x00000108      0x208 build/default/debug/_ext/1047219354/drv_oc_static.o
+ .debug_frame   0x00000310      0x9c8 build/default/debug/_ext/1407244131/drv_tmr_static.o
+ .debug_frame   0x00000cd8      0x630 build/default/debug/_ext/1407244131/drv_tmr_mapping.o
+ .debug_frame   0x00001308      0x100 build/default/debug/_ext/639803181/sys_clk_pic32mx.o
+ .debug_frame   0x00001408      0x1ac build/default/debug/_ext/340578644/sys_devcon.o
+ .debug_frame   0x000015b4       0x34 build/default/debug/_ext/340578644/sys_devcon_pic32mx.o
+ .debug_frame   0x000015e8      0x540 build/default/debug/_ext/822048611/sys_ports_static.o
+ .debug_frame   0x00001b28       0x34 build/default/debug/_ext/1688732426/system_init.o
+ .debug_frame   0x00001b5c      0x190 build/default/debug/_ext/1688732426/system_interrupt.o
+ .debug_frame   0x00001cec       0x2c build/default/debug/_ext/1688732426/system_exceptions.o
+ .debug_frame   0x00001d18       0x34 build/default/debug/_ext/1688732426/system_tasks.o
+ .debug_frame   0x00001d4c       0x50 build/default/debug/_ext/1360937237/app.o
+ .debug_frame   0x00001d9c       0x2c build/default/debug/_ext/1360937237/main.o
+ .debug_frame   0x00001dc8      0x150 build/default/debug/_ext/1623445232/bsp.o
+ .debug_frame   0x00001f18       0xe0 build/default/debug/_ext/1623445232/Mc32Delays.o
+ .debug_frame   0x00001ff8       0x58 build/default/debug/_ext/1623445232/Mc32DriverAdc.o
+ .debug_frame   0x00002050       0x58 build/default/debug/_ext/1623445232/Mc32DriverAdcAlt.o
+ .debug_frame   0x000020a8      0x1b8 build/default/debug/_ext/1623445232/Mc32DriverLcd.o
+ .debug_frame   0x00002260       0xa0 build/default/debug/_ext/1623445232/Mc32CoreTimer.o
+ .debug_frame   0x00002300       0xe8 build/default/debug/_ext/1140991836/sys_int_pic32.o
+ .debug_frame   0x000023e8       0xb0 build/default/debug/_ext/1360937237/gestPWM.o
+ .debug_frame   0x00002498       0x2c c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libpic32.a(default-bootstrap-exception-handler.o)
+ .debug_frame   0x000024c4       0x20 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libpic32.a(default-on-reset.o)
+ .debug_frame   0x000024e4       0x20 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libpic32.a(default-on-bootstrap.o)
+ .debug_frame   0x00002504       0x20 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libpic32.a(defaultinterrupt.o)
+ .debug_frame   0x00002524       0x2c c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libc.a(vsprintf.o)
+ .debug_frame   0x00002550       0x9c c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libc.a(doprnt.o)
+ .debug_frame   0x000025ec       0x30 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libc.a(_fputc_simple.o)
+ .debug_frame   0x0000261c       0x38 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libc.a(_flsbuf_simple.o)
+ .debug_frame   0x00002654       0x34 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libe.a(_fixunsdfdi.o)
+ .debug_frame   0x00002688       0x20 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libe.a(_orderdf2.o)
+ .debug_frame   0x000026a8       0x20 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libe.a(_fixdfdi.o)
+ .debug_frame   0x000026c8       0x2c c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3\libgcc.a(_floatundidf.o)
+ .debug_frame   0x000026f4       0x20 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3\libgcc.a(_udivdi3.o)
+ .debug_frame   0x00002714       0x20 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3\libgcc.a(_umoddi3.o)
+ .debug_frame   0x00002734       0x2c c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3\libgcc.a(floatunsidf.o)
+ .debug_frame   0x00002760       0x38 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libpic32.a(write.o)
+ .debug_frame   0x00002798       0x2c c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libpic32.a(_mon_putc.o)
 
-.debug_str      0x00000000       0xf2
+.debug_str      0x00000000       0xf8
  *(.debug_str)
- .debug_str     0x00000000        0x0 build/default/debug/_ext/1360937237/app.o
- .debug_str     0x00000000        0x0 build/default/debug/_ext/1360937237/main.o
- .debug_str     0x00000000       0x10 build/default/debug/_ext/1140991836/sys_int_pic32.o
- .debug_str     0x00000010        0x0 build/default/debug/_ext/1623445232/bsp.o
- .debug_str     0x00000010       0x17 build/default/debug/_ext/1623445232/Mc32Delays.o
- .debug_str     0x00000027        0x0 build/default/debug/_ext/1623445232/Mc32DriverAdc.o
- .debug_str     0x00000027        0x0 build/default/debug/_ext/1623445232/Mc32DriverAdcAlt.o
- .debug_str     0x00000027        0xe build/default/debug/_ext/1623445232/Mc32DriverLcd.o
- .debug_str     0x00000035        0x0 build/default/debug/_ext/1623445232/Mc32CoreTimer.o
- .debug_str     0x00000035       0x13 build/default/debug/_ext/1047219354/drv_oc_mapping.o
- .debug_str     0x00000048        0x0 build/default/debug/_ext/1047219354/drv_oc_static.o
- .debug_str     0x00000048       0x58 build/default/debug/_ext/1407244131/drv_tmr_static.o
- .debug_str     0x000000a0        0xe build/default/debug/_ext/1407244131/drv_tmr_mapping.o
- .debug_str     0x000000ae        0x0 build/default/debug/_ext/639803181/sys_clk_pic32mx.o
- .debug_str     0x000000ae       0x10 build/default/debug/_ext/340578644/sys_devcon.o
- .debug_str     0x000000be        0x0 build/default/debug/_ext/340578644/sys_devcon_pic32mx.o
- .debug_str     0x000000be       0x34 build/default/debug/_ext/822048611/sys_ports_static.o
- .debug_str     0x000000f2        0x0 build/default/debug/_ext/1688732426/system_init.o
- .debug_str     0x000000f2        0x0 build/default/debug/_ext/1688732426/system_interrupt.o
- .debug_str     0x000000f2        0x0 build/default/debug/_ext/1688732426/system_exceptions.o
- .debug_str     0x000000f2        0x0 build/default/debug/_ext/1688732426/system_tasks.o
- .debug_str     0x000000f2        0x0 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libpic32.a(default-bootstrap-exception-handler.o)
- .debug_str     0x000000f2        0x0 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libpic32.a(default-on-reset.o)
- .debug_str     0x000000f2        0x0 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libpic32.a(default-on-bootstrap.o)
- .debug_str     0x000000f2        0x0 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libpic32.a(defaultinterrupt.o)
- .debug_str     0x000000f2        0x0 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libc.a(vsprintf.o)
- .debug_str     0x000000f2        0x0 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libc.a(doprnt.o)
- .debug_str     0x000000f2        0x0 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libc.a(_fputc_simple.o)
- .debug_str     0x000000f2        0x0 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libc.a(ctype.o)
- .debug_str     0x000000f2        0x0 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libc.a(ldpowers.o)
- .debug_str     0x000000f2        0x0 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libc.a(_iob.o)
- .debug_str     0x000000f2        0x0 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libc.a(_flsbuf_simple.o)
- .debug_str     0x000000f2        0x0 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libe.a(_fixunsdfdi.o)
- .debug_str     0x000000f2        0x0 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libe.a(_orderdf2.o)
- .debug_str     0x000000f2        0x0 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libe.a(_fixdfdi.o)
- .debug_str     0x000000f2        0x0 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3\libgcc.a(_floatundidf.o)
- .debug_str     0x000000f2        0x0 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3\libgcc.a(_udivdi3.o)
- .debug_str     0x000000f2        0x0 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3\libgcc.a(_umoddi3.o)
- .debug_str     0x000000f2        0x0 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3\libgcc.a(floatunsidf.o)
- .debug_str     0x000000f2        0x0 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libpic32.a(write.o)
- .debug_str     0x000000f2        0x0 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libpic32.a(_mon_putc.o)
- .debug_str     0x000000f2        0x0 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libpic32.a(xc32_uart.o)
+ .debug_str     0x00000000       0x13 build/default/debug/_ext/1047219354/drv_oc_mapping.o
+ .debug_str     0x00000013        0x0 build/default/debug/_ext/1047219354/drv_oc_static.o
+ .debug_str     0x00000013       0x58 build/default/debug/_ext/1407244131/drv_tmr_static.o
+ .debug_str     0x0000006b        0xe build/default/debug/_ext/1407244131/drv_tmr_mapping.o
+ .debug_str     0x00000079        0x0 build/default/debug/_ext/639803181/sys_clk_pic32mx.o
+ .debug_str     0x00000079       0x10 build/default/debug/_ext/340578644/sys_devcon.o
+ .debug_str     0x00000089        0x0 build/default/debug/_ext/340578644/sys_devcon_pic32mx.o
+ .debug_str     0x00000089       0x34 build/default/debug/_ext/822048611/sys_ports_static.o
+ .debug_str     0x000000bd        0x0 build/default/debug/_ext/1688732426/system_init.o
+ .debug_str     0x000000bd        0x0 build/default/debug/_ext/1688732426/system_interrupt.o
+ .debug_str     0x000000bd        0x0 build/default/debug/_ext/1688732426/system_exceptions.o
+ .debug_str     0x000000bd        0x0 build/default/debug/_ext/1688732426/system_tasks.o
+ .debug_str     0x000000bd        0x0 build/default/debug/_ext/1360937237/app.o
+ .debug_str     0x000000bd        0x0 build/default/debug/_ext/1360937237/main.o
+ .debug_str     0x000000bd        0x0 build/default/debug/_ext/1623445232/bsp.o
+ .debug_str     0x000000bd       0x17 build/default/debug/_ext/1623445232/Mc32Delays.o
+ .debug_str     0x000000d4        0x0 build/default/debug/_ext/1623445232/Mc32DriverAdc.o
+ .debug_str     0x000000d4        0x0 build/default/debug/_ext/1623445232/Mc32DriverAdcAlt.o
+ .debug_str     0x000000d4        0xe build/default/debug/_ext/1623445232/Mc32DriverLcd.o
+ .debug_str     0x000000e2        0x0 build/default/debug/_ext/1623445232/Mc32CoreTimer.o
+ .debug_str     0x000000e2       0x10 build/default/debug/_ext/1140991836/sys_int_pic32.o
+ .debug_str     0x000000f2        0x6 build/default/debug/_ext/1360937237/gestPWM.o
+ .debug_str     0x000000f8        0x0 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libpic32.a(default-bootstrap-exception-handler.o)
+ .debug_str     0x000000f8        0x0 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libpic32.a(default-on-reset.o)
+ .debug_str     0x000000f8        0x0 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libpic32.a(default-on-bootstrap.o)
+ .debug_str     0x000000f8        0x0 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libpic32.a(defaultinterrupt.o)
+ .debug_str     0x000000f8        0x0 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libc.a(vsprintf.o)
+ .debug_str     0x000000f8        0x0 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libc.a(doprnt.o)
+ .debug_str     0x000000f8        0x0 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libc.a(_fputc_simple.o)
+ .debug_str     0x000000f8        0x0 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libc.a(ctype.o)
+ .debug_str     0x000000f8        0x0 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libc.a(ldpowers.o)
+ .debug_str     0x000000f8        0x0 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libc.a(_iob.o)
+ .debug_str     0x000000f8        0x0 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libc.a(_flsbuf_simple.o)
+ .debug_str     0x000000f8        0x0 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libe.a(_fixunsdfdi.o)
+ .debug_str     0x000000f8        0x0 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libe.a(_orderdf2.o)
+ .debug_str     0x000000f8        0x0 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libe.a(_fixdfdi.o)
+ .debug_str     0x000000f8        0x0 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3\libgcc.a(_floatundidf.o)
+ .debug_str     0x000000f8        0x0 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3\libgcc.a(_udivdi3.o)
+ .debug_str     0x000000f8        0x0 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3\libgcc.a(_umoddi3.o)
+ .debug_str     0x000000f8        0x0 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3\libgcc.a(floatunsidf.o)
+ .debug_str     0x000000f8        0x0 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libpic32.a(write.o)
+ .debug_str     0x000000f8        0x0 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libpic32.a(_mon_putc.o)
+ .debug_str     0x000000f8        0x0 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libpic32.a(xc32_uart.o)
 
-.debug_loc      0x00000000     0x8c80
+.debug_loc      0x00000000     0x8dd4
  *(.debug_loc)
- .debug_loc     0x00000000       0xa7 build/default/debug/_ext/1360937237/app.o
- .debug_loc     0x000000a7       0x2c build/default/debug/_ext/1360937237/main.o
- .debug_loc     0x000000d3      0x30f build/default/debug/_ext/1140991836/sys_int_pic32.o
- .debug_loc     0x000003e2      0x4d0 build/default/debug/_ext/1623445232/bsp.o
- .debug_loc     0x000008b2      0x349 build/default/debug/_ext/1623445232/Mc32Delays.o
- .debug_loc     0x00000bfb       0xd6 build/default/debug/_ext/1623445232/Mc32DriverAdc.o
- .debug_loc     0x00000cd1       0xd6 build/default/debug/_ext/1623445232/Mc32DriverAdcAlt.o
- .debug_loc     0x00000da7      0x5c1 build/default/debug/_ext/1623445232/Mc32DriverLcd.o
- .debug_loc     0x00001368      0x110 build/default/debug/_ext/1623445232/Mc32CoreTimer.o
- .debug_loc     0x00001478      0x654 build/default/debug/_ext/1047219354/drv_oc_mapping.o
- .debug_loc     0x00001acc      0x45d build/default/debug/_ext/1047219354/drv_oc_static.o
- .debug_loc     0x00001f29     0x1cca build/default/debug/_ext/1407244131/drv_tmr_static.o
- .debug_loc     0x00003bf3     0x1789 build/default/debug/_ext/1407244131/drv_tmr_mapping.o
- .debug_loc     0x0000537c      0x213 build/default/debug/_ext/639803181/sys_clk_pic32mx.o
- .debug_loc     0x0000558f      0x430 build/default/debug/_ext/340578644/sys_devcon.o
- .debug_loc     0x000059bf      0x134 build/default/debug/_ext/340578644/sys_devcon_pic32mx.o
- .debug_loc     0x00005af3     0x196e build/default/debug/_ext/822048611/sys_ports_static.o
- .debug_loc     0x00007461       0x7b build/default/debug/_ext/1688732426/system_init.o
- .debug_loc     0x000074dc      0x11c build/default/debug/_ext/1688732426/system_interrupt.o
- .debug_loc     0x000075f8       0x2c build/default/debug/_ext/1688732426/system_exceptions.o
- .debug_loc     0x00007624       0x44 build/default/debug/_ext/1688732426/system_tasks.o
- .debug_loc     0x00007668       0x2c c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libpic32.a(default-bootstrap-exception-handler.o)
- .debug_loc     0x00007694       0x2c c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libe.a(_fixunsdfdi.o)
- .debug_loc     0x000076c0       0x41 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3\libgcc.a(_floatundidf.o)
- .debug_loc     0x00007701      0xa6a c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3\libgcc.a(_udivdi3.o)
- .debug_loc     0x0000816b      0xa3d c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3\libgcc.a(_umoddi3.o)
- .debug_loc     0x00008ba8       0x80 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3\libgcc.a(floatunsidf.o)
- .debug_loc     0x00008c28       0x38 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libpic32.a(write.o)
- .debug_loc     0x00008c60       0x20 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libpic32.a(_mon_putc.o)
+ .debug_loc     0x00000000      0x654 build/default/debug/_ext/1047219354/drv_oc_mapping.o
+ .debug_loc     0x00000654      0x45d build/default/debug/_ext/1047219354/drv_oc_static.o
+ .debug_loc     0x00000ab1     0x1cca build/default/debug/_ext/1407244131/drv_tmr_static.o
+ .debug_loc     0x0000277b     0x1789 build/default/debug/_ext/1407244131/drv_tmr_mapping.o
+ .debug_loc     0x00003f04      0x213 build/default/debug/_ext/639803181/sys_clk_pic32mx.o
+ .debug_loc     0x00004117      0x430 build/default/debug/_ext/340578644/sys_devcon.o
+ .debug_loc     0x00004547      0x134 build/default/debug/_ext/340578644/sys_devcon_pic32mx.o
+ .debug_loc     0x0000467b     0x196e build/default/debug/_ext/822048611/sys_ports_static.o
+ .debug_loc     0x00005fe9       0x7b build/default/debug/_ext/1688732426/system_init.o
+ .debug_loc     0x00006064      0x11c build/default/debug/_ext/1688732426/system_interrupt.o
+ .debug_loc     0x00006180       0x2c build/default/debug/_ext/1688732426/system_exceptions.o
+ .debug_loc     0x000061ac       0x44 build/default/debug/_ext/1688732426/system_tasks.o
+ .debug_loc     0x000061f0       0xa7 build/default/debug/_ext/1360937237/app.o
+ .debug_loc     0x00006297       0x2c build/default/debug/_ext/1360937237/main.o
+ .debug_loc     0x000062c3      0x4d0 build/default/debug/_ext/1623445232/bsp.o
+ .debug_loc     0x00006793      0x349 build/default/debug/_ext/1623445232/Mc32Delays.o
+ .debug_loc     0x00006adc       0xd6 build/default/debug/_ext/1623445232/Mc32DriverAdc.o
+ .debug_loc     0x00006bb2       0xd6 build/default/debug/_ext/1623445232/Mc32DriverAdcAlt.o
+ .debug_loc     0x00006c88      0x5c1 build/default/debug/_ext/1623445232/Mc32DriverLcd.o
+ .debug_loc     0x00007249      0x110 build/default/debug/_ext/1623445232/Mc32CoreTimer.o
+ .debug_loc     0x00007359      0x30f build/default/debug/_ext/1140991836/sys_int_pic32.o
+ .debug_loc     0x00007668      0x154 build/default/debug/_ext/1360937237/gestPWM.o
+ .debug_loc     0x000077bc       0x2c c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libpic32.a(default-bootstrap-exception-handler.o)
+ .debug_loc     0x000077e8       0x2c c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libe.a(_fixunsdfdi.o)
+ .debug_loc     0x00007814       0x41 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3\libgcc.a(_floatundidf.o)
+ .debug_loc     0x00007855      0xa6a c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3\libgcc.a(_udivdi3.o)
+ .debug_loc     0x000082bf      0xa3d c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3\libgcc.a(_umoddi3.o)
+ .debug_loc     0x00008cfc       0x80 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3\libgcc.a(floatunsidf.o)
+ .debug_loc     0x00008d7c       0x38 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libpic32.a(write.o)
+ .debug_loc     0x00008db4       0x20 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libpic32.a(_mon_putc.o)
 
 .debug_macinfo
  *(.debug_macinfo)
@@ -8660,135 +8688,138 @@ END GROUP
 .debug_pubtypes
  *(.debug_pubtypes)
 
-.debug_ranges   0x00000000      0xae0
+.debug_ranges   0x00000000      0xb10
  *(.debug_ranges)
- .debug_ranges  0x00000000       0x18 build/default/debug/_ext/1360937237/app.o
- .debug_ranges  0x00000018       0x10 build/default/debug/_ext/1360937237/main.o
- .debug_ranges  0x00000028       0x38 build/default/debug/_ext/1140991836/sys_int_pic32.o
- .debug_ranges  0x00000060       0x50 build/default/debug/_ext/1623445232/bsp.o
- .debug_ranges  0x000000b0       0x38 build/default/debug/_ext/1623445232/Mc32Delays.o
- .debug_ranges  0x000000e8       0x18 build/default/debug/_ext/1623445232/Mc32DriverAdc.o
- .debug_ranges  0x00000100       0x18 build/default/debug/_ext/1623445232/Mc32DriverAdcAlt.o
- .debug_ranges  0x00000118       0x68 build/default/debug/_ext/1623445232/Mc32DriverLcd.o
- .debug_ranges  0x00000180       0x28 build/default/debug/_ext/1623445232/Mc32CoreTimer.o
- .debug_ranges  0x000001a8       0x40 build/default/debug/_ext/1047219354/drv_oc_mapping.o
- .debug_ranges  0x000001e8       0x78 build/default/debug/_ext/1047219354/drv_oc_static.o
- .debug_ranges  0x00000260      0x238 build/default/debug/_ext/1407244131/drv_tmr_static.o
- .debug_ranges  0x00000498      0x178 build/default/debug/_ext/1407244131/drv_tmr_mapping.o
- .debug_ranges  0x00000610       0x40 build/default/debug/_ext/639803181/sys_clk_pic32mx.o
- .debug_ranges  0x00000650       0x68 build/default/debug/_ext/340578644/sys_devcon.o
- .debug_ranges  0x000006b8       0x10 build/default/debug/_ext/340578644/sys_devcon_pic32mx.o
- .debug_ranges  0x000006c8      0x138 build/default/debug/_ext/822048611/sys_ports_static.o
- .debug_ranges  0x00000800       0x10 build/default/debug/_ext/1688732426/system_init.o
- .debug_ranges  0x00000810       0x28 build/default/debug/_ext/1688732426/system_interrupt.o
- .debug_ranges  0x00000838       0x10 build/default/debug/_ext/1688732426/system_exceptions.o
- .debug_ranges  0x00000848       0x10 build/default/debug/_ext/1688732426/system_tasks.o
- .debug_ranges  0x00000858       0x38 C:\Users\MOHZIT~1\AppData\Local\Temp\ccCsrWWk.o
- .debug_ranges  0x00000890       0x10 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libpic32.a(default-bootstrap-exception-handler.o)
- .debug_ranges  0x000008a0       0x10 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libpic32.a(default-on-reset.o)
- .debug_ranges  0x000008b0       0x10 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libpic32.a(default-on-bootstrap.o)
- .debug_ranges  0x000008c0       0x10 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libpic32.a(defaultinterrupt.o)
- .debug_ranges  0x000008d0       0x10 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libc.a(vsprintf.o)
- .debug_ranges  0x000008e0       0x20 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libc.a(doprnt.o)
- .debug_ranges  0x00000900       0x10 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libc.a(_fputc_simple.o)
- .debug_ranges  0x00000910       0x10 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libc.a(_flsbuf_simple.o)
- .debug_ranges  0x00000920       0x10 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libe.a(_fixunsdfdi.o)
- .debug_ranges  0x00000930       0x10 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libe.a(_orderdf2.o)
- .debug_ranges  0x00000940       0x10 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libe.a(_fixdfdi.o)
- .debug_ranges  0x00000950       0x98 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3\libgcc.a(_udivdi3.o)
- .debug_ranges  0x000009e8       0xd8 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3\libgcc.a(_umoddi3.o)
- .debug_ranges  0x00000ac0       0x10 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libpic32.a(write.o)
- .debug_ranges  0x00000ad0       0x10 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libpic32.a(_mon_putc.o)
+ .debug_ranges  0x00000000       0x40 build/default/debug/_ext/1047219354/drv_oc_mapping.o
+ .debug_ranges  0x00000040       0x78 build/default/debug/_ext/1047219354/drv_oc_static.o
+ .debug_ranges  0x000000b8      0x238 build/default/debug/_ext/1407244131/drv_tmr_static.o
+ .debug_ranges  0x000002f0      0x178 build/default/debug/_ext/1407244131/drv_tmr_mapping.o
+ .debug_ranges  0x00000468       0x40 build/default/debug/_ext/639803181/sys_clk_pic32mx.o
+ .debug_ranges  0x000004a8       0x68 build/default/debug/_ext/340578644/sys_devcon.o
+ .debug_ranges  0x00000510       0x10 build/default/debug/_ext/340578644/sys_devcon_pic32mx.o
+ .debug_ranges  0x00000520      0x138 build/default/debug/_ext/822048611/sys_ports_static.o
+ .debug_ranges  0x00000658       0x10 build/default/debug/_ext/1688732426/system_init.o
+ .debug_ranges  0x00000668       0x28 build/default/debug/_ext/1688732426/system_interrupt.o
+ .debug_ranges  0x00000690       0x10 build/default/debug/_ext/1688732426/system_exceptions.o
+ .debug_ranges  0x000006a0       0x10 build/default/debug/_ext/1688732426/system_tasks.o
+ .debug_ranges  0x000006b0       0x18 build/default/debug/_ext/1360937237/app.o
+ .debug_ranges  0x000006c8       0x10 build/default/debug/_ext/1360937237/main.o
+ .debug_ranges  0x000006d8       0x50 build/default/debug/_ext/1623445232/bsp.o
+ .debug_ranges  0x00000728       0x38 build/default/debug/_ext/1623445232/Mc32Delays.o
+ .debug_ranges  0x00000760       0x18 build/default/debug/_ext/1623445232/Mc32DriverAdc.o
+ .debug_ranges  0x00000778       0x18 build/default/debug/_ext/1623445232/Mc32DriverAdcAlt.o
+ .debug_ranges  0x00000790       0x68 build/default/debug/_ext/1623445232/Mc32DriverLcd.o
+ .debug_ranges  0x000007f8       0x28 build/default/debug/_ext/1623445232/Mc32CoreTimer.o
+ .debug_ranges  0x00000820       0x38 build/default/debug/_ext/1140991836/sys_int_pic32.o
+ .debug_ranges  0x00000858       0x30 build/default/debug/_ext/1360937237/gestPWM.o
+ .debug_ranges  0x00000888       0x38 C:\Users\MOHZIT~1\AppData\Local\Temp\ccQJStjk.o
+ .debug_ranges  0x000008c0       0x10 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libpic32.a(default-bootstrap-exception-handler.o)
+ .debug_ranges  0x000008d0       0x10 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libpic32.a(default-on-reset.o)
+ .debug_ranges  0x000008e0       0x10 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libpic32.a(default-on-bootstrap.o)
+ .debug_ranges  0x000008f0       0x10 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libpic32.a(defaultinterrupt.o)
+ .debug_ranges  0x00000900       0x10 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libc.a(vsprintf.o)
+ .debug_ranges  0x00000910       0x20 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libc.a(doprnt.o)
+ .debug_ranges  0x00000930       0x10 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libc.a(_fputc_simple.o)
+ .debug_ranges  0x00000940       0x10 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libc.a(_flsbuf_simple.o)
+ .debug_ranges  0x00000950       0x10 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libe.a(_fixunsdfdi.o)
+ .debug_ranges  0x00000960       0x10 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libe.a(_orderdf2.o)
+ .debug_ranges  0x00000970       0x10 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libe.a(_fixdfdi.o)
+ .debug_ranges  0x00000980       0x98 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3\libgcc.a(_udivdi3.o)
+ .debug_ranges  0x00000a18       0xd8 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3\libgcc.a(_umoddi3.o)
+ .debug_ranges  0x00000af0       0x10 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libpic32.a(write.o)
+ .debug_ranges  0x00000b00       0x10 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libpic32.a(_mon_putc.o)
 
 .gnu.attributes
                 0x00000000       0x10
  *(.gnu.attributes)
  .gnu.attributes
-                0x00000000       0x10 build/default/debug/_ext/1360937237/app.o
+                0x00000000       0x10 build/default/debug/_ext/1047219354/drv_oc_mapping.o
  .gnu.attributes
-                0x00000010       0x10 build/default/debug/_ext/1360937237/main.o
+                0x00000010       0x10 build/default/debug/_ext/1047219354/drv_oc_static.o
  .gnu.attributes
-                0x00000020       0x10 build/default/debug/_ext/1140991836/sys_int_pic32.o
+                0x00000020       0x10 build/default/debug/_ext/1407244131/drv_tmr_static.o
  .gnu.attributes
-                0x00000030       0x10 build/default/debug/_ext/1623445232/bsp.o
+                0x00000030       0x10 build/default/debug/_ext/1407244131/drv_tmr_mapping.o
  .gnu.attributes
-                0x00000040       0x10 build/default/debug/_ext/1623445232/Mc32Delays.o
+                0x00000040       0x10 build/default/debug/_ext/639803181/sys_clk_pic32mx.o
  .gnu.attributes
-                0x00000050       0x10 build/default/debug/_ext/1623445232/Mc32DriverAdc.o
+                0x00000050       0x10 build/default/debug/_ext/340578644/sys_devcon.o
  .gnu.attributes
-                0x00000060       0x10 build/default/debug/_ext/1623445232/Mc32DriverAdcAlt.o
+                0x00000060       0x10 build/default/debug/_ext/340578644/sys_devcon_pic32mx.o
  .gnu.attributes
-                0x00000070       0x10 build/default/debug/_ext/1623445232/Mc32DriverLcd.o
+                0x00000070       0x10 build/default/debug/_ext/822048611/sys_ports_static.o
  .gnu.attributes
-                0x00000080       0x10 build/default/debug/_ext/1623445232/Mc32CoreTimer.o
+                0x00000080       0x10 build/default/debug/_ext/1688732426/system_init.o
  .gnu.attributes
-                0x00000090       0x10 build/default/debug/_ext/1047219354/drv_oc_mapping.o
+                0x00000090       0x10 build/default/debug/_ext/1688732426/system_interrupt.o
  .gnu.attributes
-                0x000000a0       0x10 build/default/debug/_ext/1047219354/drv_oc_static.o
+                0x000000a0       0x10 build/default/debug/_ext/1688732426/system_exceptions.o
  .gnu.attributes
-                0x000000b0       0x10 build/default/debug/_ext/1407244131/drv_tmr_static.o
+                0x000000b0       0x10 build/default/debug/_ext/1688732426/system_tasks.o
  .gnu.attributes
-                0x000000c0       0x10 build/default/debug/_ext/1407244131/drv_tmr_mapping.o
+                0x000000c0       0x10 build/default/debug/_ext/1360937237/app.o
  .gnu.attributes
-                0x000000d0       0x10 build/default/debug/_ext/639803181/sys_clk_pic32mx.o
+                0x000000d0       0x10 build/default/debug/_ext/1360937237/main.o
  .gnu.attributes
-                0x000000e0       0x10 build/default/debug/_ext/340578644/sys_devcon.o
+                0x000000e0       0x10 build/default/debug/_ext/1623445232/bsp.o
  .gnu.attributes
-                0x000000f0       0x10 build/default/debug/_ext/340578644/sys_devcon_pic32mx.o
+                0x000000f0       0x10 build/default/debug/_ext/1623445232/Mc32Delays.o
  .gnu.attributes
-                0x00000100       0x10 build/default/debug/_ext/822048611/sys_ports_static.o
+                0x00000100       0x10 build/default/debug/_ext/1623445232/Mc32DriverAdc.o
  .gnu.attributes
-                0x00000110       0x10 build/default/debug/_ext/1688732426/system_init.o
+                0x00000110       0x10 build/default/debug/_ext/1623445232/Mc32DriverAdcAlt.o
  .gnu.attributes
-                0x00000120       0x10 build/default/debug/_ext/1688732426/system_interrupt.o
+                0x00000120       0x10 build/default/debug/_ext/1623445232/Mc32DriverLcd.o
  .gnu.attributes
-                0x00000130       0x10 build/default/debug/_ext/1688732426/system_exceptions.o
+                0x00000130       0x10 build/default/debug/_ext/1623445232/Mc32CoreTimer.o
  .gnu.attributes
-                0x00000140       0x10 build/default/debug/_ext/1688732426/system_tasks.o
+                0x00000140       0x10 build/default/debug/_ext/1140991836/sys_int_pic32.o
  .gnu.attributes
-                0x00000150       0x10 ..\..\..\..\..\..\..\bin\framework\peripheral\PIC32MX795F512L_peripherals.a(peripheral.o)
+                0x00000150       0x10 build/default/debug/_ext/1360937237/gestPWM.o
  .gnu.attributes
-                0x00000160       0x10 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libpic32.a(default-bootstrap-exception-handler.o)
+                0x00000160       0x10 ..\..\..\..\..\..\..\bin\framework\peripheral\PIC32MX795F512L_peripherals.a(peripheral.o)
  .gnu.attributes
-                0x00000170       0x10 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libpic32.a(default-on-reset.o)
+                0x00000170       0x10 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libpic32.a(default-bootstrap-exception-handler.o)
  .gnu.attributes
-                0x00000180       0x10 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libpic32.a(default-on-bootstrap.o)
+                0x00000180       0x10 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libpic32.a(default-on-reset.o)
  .gnu.attributes
-                0x00000190       0x10 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libpic32.a(defaultinterrupt.o)
+                0x00000190       0x10 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libpic32.a(default-on-bootstrap.o)
  .gnu.attributes
-                0x000001a0       0x10 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libc.a(vsprintf.o)
+                0x000001a0       0x10 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libpic32.a(defaultinterrupt.o)
  .gnu.attributes
-                0x000001b0       0x10 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libc.a(doprnt.o)
+                0x000001b0       0x10 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libc.a(vsprintf.o)
  .gnu.attributes
-                0x000001c0       0x10 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libc.a(_fputc_simple.o)
+                0x000001c0       0x10 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libc.a(doprnt.o)
  .gnu.attributes
-                0x000001d0       0x10 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libc.a(ctype.o)
+                0x000001d0       0x10 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libc.a(_fputc_simple.o)
  .gnu.attributes
-                0x000001e0       0x10 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libc.a(ldpowers.o)
+                0x000001e0       0x10 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libc.a(ctype.o)
  .gnu.attributes
-                0x000001f0       0x10 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libc.a(_iob.o)
+                0x000001f0       0x10 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libc.a(ldpowers.o)
  .gnu.attributes
-                0x00000200       0x10 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libc.a(_flsbuf_simple.o)
+                0x00000200       0x10 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libc.a(_iob.o)
  .gnu.attributes
-                0x00000210       0x10 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libe.a(_fixunsdfdi.o)
+                0x00000210       0x10 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libc.a(_flsbuf_simple.o)
  .gnu.attributes
-                0x00000220       0x10 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libe.a(_orderdf2.o)
+                0x00000220       0x10 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libe.a(_fixunsdfdi.o)
  .gnu.attributes
-                0x00000230       0x10 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libe.a(_fixdfdi.o)
+                0x00000230       0x10 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libe.a(_orderdf2.o)
  .gnu.attributes
-                0x00000240       0x10 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3\libgcc.a(_floatundidf.o)
+                0x00000240       0x10 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libe.a(_fixdfdi.o)
  .gnu.attributes
-                0x00000250       0x10 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3\libgcc.a(_udivdi3.o)
+                0x00000250       0x10 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3\libgcc.a(_floatundidf.o)
  .gnu.attributes
-                0x00000260       0x10 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3\libgcc.a(_umoddi3.o)
+                0x00000260       0x10 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3\libgcc.a(_udivdi3.o)
  .gnu.attributes
-                0x00000270       0x10 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3\libgcc.a(floatunsidf.o)
+                0x00000270       0x10 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3\libgcc.a(_umoddi3.o)
  .gnu.attributes
-                0x00000280       0x10 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libpic32.a(write.o)
+                0x00000280       0x10 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3\libgcc.a(floatunsidf.o)
  .gnu.attributes
-                0x00000290       0x10 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libpic32.a(_mon_putc.o)
+                0x00000290       0x10 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libpic32.a(write.o)
  .gnu.attributes
-                0x000002a0       0x10 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libpic32.a(xc32_uart.o)
+                0x000002a0       0x10 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libpic32.a(_mon_putc.o)
+ .gnu.attributes
+                0x000002b0       0x10 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libpic32.a(xc32_uart.o)
 LOAD c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3\libgcc.a
 START GROUP
 LOAD c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\libpic32.a
@@ -8810,11 +8841,11 @@ LOAD data_init
 .reginfo        0x00000000       0x18
  .reginfo       0x00000000       0x18 c:/program files/microchip/xc32/v2.50/bin/bin/../../lib/gcc/pic32mx/4.8.3/../../../../pic32mx/lib\debug-exception-return.o
 
-.stack          0xa0000088      0x400
- .stack         0xa0000088      0x400 stack
+.stack          0xa0000090      0x400
+ .stack         0xa0000090      0x400 stack
 
-.data           0xa0000020       0x4c
- .data          0xa0000020       0x4c build/default/debug/_ext/1688732426/system_exceptions.o
+.data           0xa0000024       0x4c
+ .data          0xa0000024       0x4c build/default/debug/_ext/1688732426/system_exceptions.o
 
 ._debug_exception
                 0xbfc00480       0x2c
@@ -8967,7 +8998,7 @@ LOAD data_init
 .text.main_entry
                 0x9d0013d4       0x54
  .text.main_entry
-                0x9d0013d4       0x54 C:\Users\MOHZIT~1\AppData\Local\Temp\ccCsrWWk.o
+                0x9d0013d4       0x54 C:\Users\MOHZIT~1\AppData\Local\Temp\ccQJStjk.o
                 0x9d001408                __crt0_exit
 
 .text._general_exception_handler
@@ -9004,17 +9035,17 @@ LOAD data_init
                 0x9d00159c       0x3c build/default/debug/_ext/340578644/sys_devcon.o
                 0x9d00159c                SYS_DEVCON_Initialize
 
-.text.SYS_INT_Initialize
-                0x9d0015d8       0x34
- .text.SYS_INT_Initialize
-                0x9d0015d8       0x34 build/default/debug/_ext/1140991836/sys_int_pic32.o
-                0x9d0015d8                SYS_INT_Initialize
-
 .text.SYS_DEVCON_JTAGDisable
-                0x9d00160c       0x34
+                0x9d0015d8       0x34
  .text.SYS_DEVCON_JTAGDisable
-                0x9d00160c       0x34 build/default/debug/_ext/340578644/sys_devcon.o
-                0x9d00160c                SYS_DEVCON_JTAGDisable
+                0x9d0015d8       0x34 build/default/debug/_ext/340578644/sys_devcon.o
+                0x9d0015d8                SYS_DEVCON_JTAGDisable
+
+.text.SYS_INT_Initialize
+                0x9d00160c       0x34
+ .text.SYS_INT_Initialize
+                0x9d00160c       0x34 build/default/debug/_ext/1140991836/sys_int_pic32.o
+                0x9d00160c                SYS_INT_Initialize
 
 .text.SYS_Tasks
                 0x9d001640       0x30
