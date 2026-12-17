@@ -88,6 +88,8 @@ absSpeed =  ||speed||
 
 Le signe de speed détermine le sens de rotation du moteur via le pont en H.
 
+#### Validation avec les mesures:
+
 ### 3.2 Servomoteur – canal AN1
 
 ```text
@@ -100,3 +102,34 @@ angle    = absAngle - 90
 | 0 | 0 | -90 |
 | 511 ou 512 | 90 | 0 |
 | 1023 | 180 | +90 |
+
+#### Validation avec les mesures:
+
+## 4. Analyse des interruptions
+Les outputs LED0 et LED1 sont utilisées comme point de mesures pour mesurer le temps d'exécution des interruptions du Timer 1 et du Timer 4. Chaque sortie est activée au début de l'appel de la fonction et est désactivée à la fin. 
+
+| Timer | Priorité | Sous-priorité |
+|---|---:|---:|
+| T1 | 4 | 0 |
+| T4 | 4 | 0 |
+
+Il est possible que le traitement du Timer 4 soit retardé par l'interruption du Timer 1 car ils ne peuvent pas s'exécuter en même temps ajoutant donc un délai minime au Timer 4.
+
+### 4.2 Interruptions de priorités différentes
+
+| Timer | Priorité | Sous-priorité |
+|---|---:|---:|
+| T1 | 4 | 0 |
+| T4 | 7 | 0 |
+
+## 5. Conclusion
+
+## 6. Fichiers du dépôt Git
+
+| Fichier | Description |
+|---|---|
+| app.c | Gestion des états de l'application et initialisation |
+| app.h | Déclarations et états de l'application |
+| GestPWM.c | Acquisition A/D, calculs et commande des PWM |
+| GestPWM.h | Déclarations des fonctions et structures PWM |
+| system_interrupt.c | Routines d'interruption des timers |
