@@ -33,4 +33,39 @@ T_timer = (PRx + 1) × P / F_PB
 PRx     = (T_timer × F_PB / P) - 1
 ```
 
+### 2.2 Configuration des Timers
+
+Une image de la configuration des timers dans Harmony:
+
 <img width="458" height="744" alt="image" src="https://github.com/user-attachments/assets/fcecd410-e8ab-438c-873c-0caaf21ce759" />
+
+### 2.3 Calcul du rapport cyclique du moteur DC - OC2
+
+Le rapport cyclique est calculé à partir de la vitesse absolue comprise entre 0 et 99%.
+
+```text
+D [%]    = absSpeed
+OC2RS    = arrondi((PR2 + 1) × D / 100)
+T_ON     = T_PWM × D / 100
+T_PWM    = 25 µs
+```
+
+### 2.4 Calcul de la largeur d'impulsion du servomoteur - OC3
+
+La période de répétition est de 7 ms. La larguer de l'impulsion varie entre 0,6 et 2,4 ms.
+
+```text
+absAngle = angle + 90
+T_imp    = 0,6 ms + (absAngle / 180) × 1,8 ms
+N_imp    = arrondi(T_imp × F_PB / P3)
+```
+
+### 2.5 PWM logiciel - LED2 
+
+Le signal est généré par comptage de 100 interruptions du Timer 4. 
+
+```text
+T_PWM_SOFT = 100 × 35 µs = 3,5 ms
+F_PWM_SOFT = 1 / 3,5 ms ≈ 285,7 Hz
+T_ON       = absSpeed × 35 µs
+```
