@@ -15,6 +15,16 @@
 #define GestPWM_H
 
 #include <stdint.h>
+#include "bsp.h"
+#include "Mc32DriverAdc.h"
+
+#define MOYENNEADC 10
+#define VALMAXADC 1023
+#define VALMAXANGLE 180
+#define VALMAXSPEED 198
+#define ANGLEDROIT 90
+#define SPEEDMAX 99
+#define VALMAXCOUNTER 100
 
 typedef struct {
     uint8_t absSpeed;    // vitesse 0 à 99
@@ -24,14 +34,6 @@ typedef struct {
 } S_pwmSettings;
 
 extern S_pwmSettings PWMData;      // pour les settings
-
-#define MOYENNEADC 10
-#define VALMAXADC 1023
-#define VALMAXANGLE 180
-#define VALMAXSPEED 198
-#define ANGLEDROIT 90
-#define SPEEDMAX 99
-#define VALMAXCOUNTER 100
 
 
 /*--------------------------------------------------------*/
