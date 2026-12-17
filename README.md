@@ -69,3 +69,34 @@ T_PWM_SOFT = 100 × 35 µs = 3,5 ms
 F_PWM_SOFT = 1 / 3,5 ms ≈ 285,7 Hz
 T_ON       = absSpeed × 35 µs
 ```
+
+## 3. Conversion des valeurs A/D
+
+Le convertisseur analoigique-numérique fournit une valeur comprise entre 0 et 1023. Une moyenne sur les 10 dernières acquisitions de chaque canal limite les variations de valeurs.
+
+```text
+consigne = arrondi(ADC_moyen × 198 / 1023)
+speed    = consigne - 99
+absSpeed =  ||speed||
+```
+
+| Valeur A/D moyenne | Consigne | Vitesse signée [%] | Rapport cyclique [%] |
+|---:|---:|---:|---:|
+| 0 | 0 | -99 | 99 |
+| 511 ou 512 | 99 | 0 | 0 |
+| 1023 | 198 | +99 | 99 |
+
+Le signe de speed détermine le sens de rotation du moteur via le pont en H.
+
+### 3.2 Servomoteur – canal AN1
+
+```text
+absAngle = arrondi(ADC_moyen × 180 / 1023)
+angle    = absAngle - 90
+```
+
+| Valeur A/D moyenne | absAngle [°] | Angle signé [°] |
+|---:|---:|---:|
+| 0 | 0 | -90 |
+| 511 ou 512 | 90 | 0 |
+| 1023 | 180 | +90 |
