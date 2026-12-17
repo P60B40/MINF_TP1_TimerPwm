@@ -62,6 +62,7 @@ SUBSTITUTE GOODS, TECHNOLOGY, SERVICES, OR ANY CLAIMS BY THIRD PARTIES
 #include "system/common/sys_common.h"
 #include "app.h"
 #include "system_definitions.h"
+#include "gestPWM.h"
 
 // *****************************************************************************
 // *****************************************************************************
@@ -73,13 +74,15 @@ SUBSTITUTE GOODS, TECHNOLOGY, SERVICES, OR ANY CLAIMS BY THIRD PARTIES
 
 void __ISR(_TIMER_1_VECTOR, ipl4AUTO) IntHandlerDrvTmrInstance0(void)
 {
-<<<<<<< HEAD
     static int16_t waitCountTMR1 = 0;
+    
+    // début mesure sur LED0
+    LED0_W = 1;
     PLIB_INT_SourceFlagClear(INT_ID_0,INT_SOURCE_TIMER_1);
-    if (waitCountTMR1>=29)  //etat d'initialisationde 3sec
+    if (waitCountTMR1>=150)  //etat d'initialisationde 3sec
     {
         APP_UpdateState(APP_STATE_SERVICE_TASKS);
-        waitCountTMR1 = 28; //etat de fonctionnement 100ms
+        waitCountTMR1 = 148; //etat de fonctionnement 100ms
     }
     else
     {
@@ -88,9 +91,8 @@ void __ISR(_TIMER_1_VECTOR, ipl4AUTO) IntHandlerDrvTmrInstance0(void)
     GPWM_GetSettings();         //Obtention vitesse et angle
     GPWM_DispSettings();        // Affichage
     GPWM_ExecPWM();            // Exécution PWM et gestion moteur
-=======
-    PLIB_INT_SourceFlagClear(INT_ID_0,INT_SOURCE_TIMER_1);
->>>>>>> 4e55dcd5064b153c572fe437868a1f891f851a3a
+    // Fin du marqueur temporel
+    LED0_W = 0;
 }
 void __ISR(_TIMER_2_VECTOR, ipl0AUTO) IntHandlerDrvTmrInstance1(void)
 {
@@ -102,7 +104,6 @@ void __ISR(_TIMER_3_VECTOR, ipl0AUTO) IntHandlerDrvTmrInstance2(void)
 }
 void __ISR(_TIMER_4_VECTOR, ipl4AUTO) IntHandlerDrvTmrInstance3(void)
 {
-<<<<<<< HEAD
     static int16_t waitCountTMR4 = 0;
     PLIB_INT_SourceFlagClear(INT_ID_0,INT_SOURCE_TIMER_4);
     if (waitCountTMR4>=99)
@@ -115,9 +116,6 @@ void __ISR(_TIMER_4_VECTOR, ipl4AUTO) IntHandlerDrvTmrInstance3(void)
         waitCountTMR4++;
     }
     GPWM_ExecPWMSoft();
-=======
-    PLIB_INT_SourceFlagClear(INT_ID_0,INT_SOURCE_TIMER_4);
->>>>>>> 4e55dcd5064b153c572fe437868a1f891f851a3a
 }
  
 /*******************************************************************************
