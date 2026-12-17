@@ -58,8 +58,11 @@ SUBSTITUTE GOODS, TECHNOLOGY, SERVICES, OR ANY CLAIMS BY THIRD PARTIES
 #include <stdlib.h>
 #include "system_config.h"
 #include "system_definitions.h"
+<<<<<<< HEAD
 #include"Mc32DriverAdc.h"
 #include "math.h"
+=======
+>>>>>>> 4e55dcd5064b153c572fe437868a1f891f851a3a
 
 // DOM-IGNORE-BEGIN
 #ifdef __cplusplus  // Provide C++ Compatibility
@@ -91,12 +94,19 @@ typedef enum
 	/* Application's state machine's initial state. */
 	APP_STATE_INIT=0,
 	APP_STATE_SERVICE_TASKS,
+<<<<<<< HEAD
     APP_STATE_WAIT,
+=======
+>>>>>>> 4e55dcd5064b153c572fe437868a1f891f851a3a
 
 	/* TODO: Define states used by the application state machine. */
 
 } APP_STATES;
 
+<<<<<<< HEAD
+=======
+
+>>>>>>> 4e55dcd5064b153c572fe437868a1f891f851a3a
 // *****************************************************************************
 /* Application Data
 
@@ -114,6 +124,7 @@ typedef struct
 {
     /* The application's current state */
     APP_STATES state;
+<<<<<<< HEAD
     
 
     /* TODO: Define any additional data used by the application. */
@@ -124,6 +135,14 @@ typedef struct
 } APP_DATA;
 
 void APP_UpdateState (APP_STATES NewState);
+=======
+
+    /* TODO: Define any additional data used by the application. */
+
+} APP_DATA;
+
+
+>>>>>>> 4e55dcd5064b153c572fe437868a1f891f851a3a
 // *****************************************************************************
 // *****************************************************************************
 // Section: Application Callback Routines
@@ -204,7 +223,10 @@ void APP_Initialize ( void );
 
 void APP_Tasks( void );
 
+<<<<<<< HEAD
 void GPWM_GetSettings(void);
+=======
+>>>>>>> 4e55dcd5064b153c572fe437868a1f891f851a3a
 
 #endif /* _APP_H */
 

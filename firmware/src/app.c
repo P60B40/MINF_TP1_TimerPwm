@@ -54,9 +54,12 @@ SUBSTITUTE GOODS, TECHNOLOGY, SERVICES, OR ANY CLAIMS BY THIRD PARTIES
 // *****************************************************************************
 
 #include "app.h"
+<<<<<<< HEAD
 #include "Mc32DriverLcd.h"
 #include "Mc32DriverAdc.h"
 
+=======
+>>>>>>> 4e55dcd5064b153c572fe437868a1f891f851a3a
 
 // *****************************************************************************
 // *****************************************************************************
@@ -118,9 +121,13 @@ APP_DATA appData;
 void APP_Initialize ( void )
 {
     /* Place the App state machine in its initial state. */
+<<<<<<< HEAD
     
     appData.state = APP_STATE_INIT;
     appData.count = 0;
+=======
+    appData.state = APP_STATE_INIT;
+>>>>>>> 4e55dcd5064b153c572fe437868a1f891f851a3a
 
     
     /* TODO: Initialize your application's state machine and other
@@ -146,6 +153,7 @@ void APP_Tasks ( void )
         /* Application's initial state. */
         case APP_STATE_INIT:
         {
+<<<<<<< HEAD
             // bool appInitialized = true;
             
             //Init du LCD
@@ -165,11 +173,22 @@ void APP_Tasks ( void )
             APP_UpdateState(APP_STATE_WAIT) ;   //rentre dans l'état d'attente
             
             
+=======
+            bool appInitialized = true;
+       
+        
+            if (appInitialized)
+            {
+            
+                appData.state = APP_STATE_SERVICE_TASKS;
+            }
+>>>>>>> 4e55dcd5064b153c572fe437868a1f891f851a3a
             break;
         }
 
         case APP_STATE_SERVICE_TASKS:
         {
+<<<<<<< HEAD
             //lecture et écriture des valeurs des ADC sur la 3ème ligne
             appData.adcRes = BSP_ReadAllADC();
             lcd_gotoxy(1,3);
@@ -177,15 +196,22 @@ void APP_Tasks ( void )
             
             
             APP_UpdateState(APP_STATE_WAIT) ;
+=======
+        
+>>>>>>> 4e55dcd5064b153c572fe437868a1f891f851a3a
             break;
         }
 
         /* TODO: implement your application state machine.*/
+<<<<<<< HEAD
         case APP_STATE_WAIT:
         {
             // Do Nothing
             break;
         }
+=======
+        
+>>>>>>> 4e55dcd5064b153c572fe437868a1f891f851a3a
 
         /* The default state should never be executed. */
         default:
@@ -197,11 +223,14 @@ void APP_Tasks ( void )
 }
 
  
+<<<<<<< HEAD
 void APP_UpdateState (APP_STATES NewState)
 {
     appData.state = NewState;
 }
 
+=======
+>>>>>>> 4e55dcd5064b153c572fe437868a1f891f851a3a
 
 /*******************************************************************************
  End of File
